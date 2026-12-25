@@ -66,21 +66,21 @@ In the charts, **yellow** is the AI (Gemini), **green** is plain Python code, an
 
 ```mermaid
 flowchart TD
-    pdf([Pitch deck PDF]) --> read[Read the text of<br/>every slide]
-    read --> pics[Read the slides that<br/>are pictures]
+    pdf([Pitch deck PDF]) --> read[Read the text of every slide]
+    read --> pics[Read the picture slides]
     pics --> cut
-    pics --> name[Name every number:<br/>what is it, and when?]
+    pics --> name[Name every number]
 
     subgraph rag [" "]
-        cut[RAG 1: cut the slides<br/>into small pieces] --> embed[RAG 2: embed<br/>each piece]
-        embed --> search[RAG 3: find the best<br/>pieces per question]
-        search --> answer[RAG 4: answer from<br/>those pieces only]
+        cut[RAG 1: cut into small pieces] --> embed[RAG 2: embed each piece]
+        embed --> search[RAG 3: find the best pieces]
+        search --> answer[RAG 4: answer from those]
     end
 
-    name --> compare[Compare the numbers<br/>and do the sums]
-    answer --> quote{{Is the quote<br/>really in the deck?}}
-    quote -- yes --> report([Report: answer, slide,<br/>exact quote, pieces])
-    quote -- no --> out[Thrown out, and<br/>listed in the report]
+    name --> compare[Compare them, do the sums]
+    answer --> quote{{Is the quote in the deck?}}
+    quote -- yes --> report([Report with slides and quotes])
+    quote -- no --> out[Thrown out and listed]
     compare --> report
 
     classDef code fill:#1f6b4a,stroke:#134631,color:#ffffff
@@ -107,15 +107,15 @@ RAG means *retrieval-augmented generation*: search first, answer second. The AI 
 
 ```mermaid
 flowchart TD
-    q([Question: how many users?]) --> words[Search words, like<br/>paying customers]
-    words --> meaning[Search by meaning<br/>#40;embeddings#41;]
-    words --> exact[Search by exact<br/>words #40;BM25#41;]
+    q([Question: how many users?]) --> words[Words like paying customers]
+    words --> meaning[Search by meaning #40;embeddings#41;]
+    words --> exact[Search by exact words #40;BM25#41;]
     meaning --> merge[Merge both rankings]
     exact --> merge
     merge --> top[Keep the best 6 pieces]
-    top --> ai[Gemini answers from<br/>them, with a quote]
+    top --> ai[Gemini answers with a quote]
     ai --> check[Code checks the quote]
-    check --> done([Answer, the 6 pieces,<br/>and which were used])
+    check --> done([Answer and the 6 pieces])
 
     classDef code fill:#1f6b4a,stroke:#134631,color:#ffffff
     classDef ai fill:#ffcf33,stroke:#b38a00,color:#1a1a1a
@@ -170,15 +170,15 @@ The AI names each number: what it measures, for when, and if it is actual or a f
 
 ```mermaid
 flowchart TD
-    two([Two values for<br/>the same thing]) --> same{{Do they agree?<br/>~13,500 and 13.5K}}
+    two([Two values for the same thing]) --> same{{Do they agree?}}
     same -- yes --> fine1[No problem]
-    same -- no --> list{{Parts of one list?<br/>75%, 50%, 10%}}
+    same -- no --> list{{Parts of one list?}}
     list -- yes --> fine1
-    list -- no --> date{{Different dates, or<br/>one is a plan?}}
-    date -- yes --> fine2[Listed as fine,<br/>with the reason]
-    date -- no --> far{{Over 10 times apart,<br/>no shared date?}}
+    list -- no --> date{{Other date, or a plan?}}
+    date -- yes --> fine2[Listed as fine]
+    date -- no --> far{{Over 10 times apart?}}
     far -- yes --> fine2
-    far -- no --> clash([Conflict: both slides,<br/>both quotes])
+    far -- no --> clash([Conflict])
 
     classDef code fill:#1f6b4a,stroke:#134631,color:#ffffff
     classDef ends fill:#ffffff,stroke:#6b7a72,color:#1a1a1a
@@ -191,7 +191,9 @@ flowchart TD
 Two different values that can both be true are listed in the report under "Checked, and fine", with the reason.
 
 - **Rounding and open ranges agree:** "~13,500" and "13.5K", or "10K+" and "12,000".
+- **Lists are fine:** "Many (75%+), Most (~50%), Some (~10%)" on one slide.
 - **Different dates are fine:** 250,000 visits in 2007 and 1.25 million in 2011. A number with no date is read as today's.
+- **More than ten times apart is listed as fine,** unless both have the same date. Two values that far apart nearly always measure different things.
 - **Prices are left out,** because one product can have several.
 - **A forecast needs proof too.** The AI can call a number a forecast, but code only accepts that if the words in or right around the number say so ("will", "plan", "target"). Otherwise one wrong label could hide a real conflict.
 - **Two names for one thing are caught as well.** Airbnb's early deck uses "$80/night" for its sum, and right below it says "$70 is avg room price". Code picks out pairs like that, and the AI says yes or no to each.
@@ -204,12 +206,12 @@ Code always tries the sums an investor would do: customers × price against reve
 
 ```mermaid
 flowchart TD
-    find[Find the big claims,<br/>like we are the leader] --> real{{Is the claim<br/>really in the deck?}}
+    find[Find the big claims] --> real{{Is the claim in the deck?}}
     real -- no --> drop[Thrown out]
-    real -- yes --> again[Search the deck again<br/>for proof of it]
-    again --> judge[Judge it from<br/>those pieces only]
-    judge --> proof{{Is the quoted proof<br/>really in the deck?}}
-    proof -- yes --> verdict([Backed up, partly,<br/>or contradicted])
+    real -- yes --> again[Search again for its proof]
+    again --> judge[Judge it from those pieces]
+    judge --> proof{{Is its proof in the deck?}}
+    proof -- yes --> verdict([The AI's verdict])
     proof -- no --> none([No proof])
 
     classDef code fill:#1f6b4a,stroke:#134631,color:#ffffff
@@ -224,17 +226,17 @@ flowchart TD
     class none bad
 ```
 
-The same claim in other words doesn't count as proof. The AI can't call a claim backed up or contradicted without a real quote. Only "partly backed up" can stand without one. Each claim also comes with what to ask the founder for, like "competitor analysis".
+The verdict is one of four: backed up, partly backed up, no proof, or contradicted by another slide. The same claim in other words doesn't count as proof. The AI can't call a claim backed up or contradicted without a real quote. Only "partly backed up" can stand without one. Each claim also comes with what to ask the founder for, like "competitor analysis".
 
 ### Quotes
 
 ```mermaid
 flowchart TD
-    q([The AI's quote<br/>and slide number]) --> there{{Is it on<br/>that slide?}}
-    there -- yes --> copy[Copy the words<br/>from the slide]
-    there -- no --> other{{A longer quote, and<br/>on another slide?}}
-    other -- yes --> fix[Correct the<br/>slide number] --> copy
-    other -- no --> out([Thrown out, and<br/>listed in the report])
+    q([Quote and slide number]) --> there{{Is it on that slide?}}
+    there -- yes --> copy[Copy the words from the slide]
+    there -- no --> other{{Long, and on another slide?}}
+    other -- yes --> fix[Correct the slide number] --> copy
+    other -- no --> out([Thrown out and listed])
     copy --> show([Shown as evidence])
 
     classDef code fill:#1f6b4a,stroke:#134631,color:#ffffff
@@ -245,7 +247,7 @@ flowchart TD
     class out bad
 ```
 
-Spaces, capitals and the style of quote marks don't matter. Every letter, digit and symbol does.
+Spaces, capitals and the style of quote marks don't matter. Every letter, digit and symbol does. A very short quote, like "82%", could be anywhere, so it has to be on the slide the AI named.
 
 ### What the deck leaves out
 
