@@ -1,0 +1,129 @@
+/* The card table: the opening scene, the scroll story and the "working" view. */
+.track { height: 560vh; }
+.stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; }
+.scene { position: absolute; inset: 0; perspective: 1500px; perspective-origin: 62% 34%; transform-style: preserve-3d; }
+
+.card {
+  --cw: clamp(240px, 30vw, 528px);      /* the same sums as in story.js and working.js */
+  position: absolute; left: 0; top: 0; width: var(--cw); aspect-ratio: 16 / 9;
+  margin: calc(var(--cw) * -9 / 32) 0 0 calc(var(--cw) / -2);
+  color: var(--ink); background: var(--card); border-radius: 4px;
+  box-shadow: 0 0 0 1px rgb(14 31 24 / .13), 0 2px 3px rgb(6 32 21 / .22), 0 14px 26px -12px rgb(6 32 21 / .5);
+  will-change: transform; container-type: inline-size;
+}
+.card > .face { position: absolute; inset: 0; padding: 7cqw; overflow: hidden; border-radius: inherit; display: flex; flex-direction: column; }
+.card .face svg { width: 100%; height: 100%; }
+.card strong { font-size: 9.4cqw; line-height: 1.02; font-weight: 720; font-stretch: 112%; letter-spacing: -.02em; }
+.card em { font-style: normal; font-size: 4.6cqw; line-height: 1.3; }
+.card .no { position: absolute; right: 4cqw; bottom: 3cqw; font-size: 3.6cqw; color: var(--ink-soft); }
+.card dl { display: grid; gap: 2.6cqw; font-size: 5.1cqw; line-height: 1.15; margin-top: auto; }
+.card dl div { display: flex; justify-content: space-between; align-items: baseline; gap: 4cqw; }
+.card dd { font-weight: 720; white-space: nowrap; }
+.card img { width: 100%; height: 100%; object-fit: cover; border-radius: inherit; }
+
+mark {
+  color: inherit; background: linear-gradient(var(--yellow), var(--yellow)) no-repeat 0 60% / 0% 82%;
+  padding: 0 .12em; margin: 0 -.12em; transition: background-size .7s var(--ease) .1s;
+}
+[data-scene="1"] mark, [data-scene="2"] .on-2 mark, [data-scene="3"] .on-3 mark, mark.lit { background-size: 100% 82%; }
+
+/* Page flags: they stick out past the edge of the slide, like the paper ones do. */
+.flag {
+  position: absolute; left: calc(100% - 3px); top: var(--at, 20%); width: 11cqw; height: 6.4cqw;
+  background: var(--flag, var(--red)); transform: scaleX(0); transform-origin: 0 50%;
+  transition: transform .45s var(--ease) calc(var(--n, 0) * 60ms);
+  box-shadow: 0 2px 3px rgb(6 32 21 / .3);
+}
+.flag.low { left: var(--at); top: calc(100% - 3px); width: 6cqw; height: 9cqw; transform: none; }
+.stage[data-scene="4"] .flag,
+[data-scene="2"] .on-2 .flag, [data-scene="3"] .on-3 .flag { transform: none; }
+
+.caption {
+  position: absolute; left: var(--gutter); top: calc(50% + min(1.4rem, 3vh)); width: min(38vw, 37rem);
+  transform: translateY(calc(-50% + var(--shift, 0px))); opacity: var(--show, 0);
+  display: grid; gap: min(1.5rem, 2.6vh); justify-items: start; pointer-events: none;
+}
+.caption.live { pointer-events: auto; }
+.caption > * { max-width: 100%; }
+.caption h1 { font-size: clamp(1.7rem, min(6vw, 11vh), 5.9rem); }
+.caption h1 span { display: block; white-space: nowrap; }
+.caption p { font-size: clamp(1.05rem, 1.35vw, 1.3rem); line-height: 1.45; max-width: min(34ch, 31vw); }
+.caption .problem { font-size: 1rem; }
+.caption .aside { font-size: 1.0625rem; font-weight: 560; }
+.caption .aside a { position: relative; }
+.caption .aside a::after { content: ""; position: absolute; inset: -.7rem -.5rem; }
+
+/* The upload box is a line printed on the felt, like the ones on a real card table. */
+.drop {
+  display: flex; align-items: center; gap: 1.1rem; padding: 1rem 1.4rem 1rem 1rem;
+  border: 2px solid var(--felt-line); border-radius: 12px; line-height: 1.25;
+}
+.drop span { max-width: 17ch; }
+
+.sum { display: grid; gap: 1.6rem; }
+.sum dt { font-size: 1.1rem; margin-bottom: .55rem; }
+.sum dd {
+  font-size: clamp(3.2rem, 6.6vw, 6.6rem); line-height: .95; font-weight: 740; letter-spacing: -.02em;
+  font-stretch: 62%; transition: font-stretch .8s var(--ease) .15s;
+}
+[data-scene="3"] .sum dd { font-stretch: calc(var(--w) * 1%); }
+
+.drophint { position: fixed; inset: 1.1rem; z-index: 40; display: grid; place-items: center; pointer-events: none;
+  border: 3px solid var(--yellow); border-radius: 18px; background: rgb(15 74 51 / .86); color: #fff;
+  opacity: 0; transition: opacity .16s; }
+.drophint span { font-size: clamp(2rem, 5vw, 4.5rem); font-weight: 720; font-stretch: 112%; letter-spacing: -.02em; }
+.dragging .drophint { opacity: 1; }
+
+/* While a deck is being checked */
+.stage--working .scene { perspective-origin: 62% 20%; }
+.progress { position: absolute; left: var(--gutter); top: 50%; transform: translateY(-50%); width: min(34vw, 30rem); display: grid; gap: min(1.6rem, 2.6vh); }
+.again { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; }
+.progress h1 { font-size: clamp(1.6rem, min(3.8vw, 6.4vh), 3.6rem); display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.12; }
+.steps { display: grid; gap: min(.7rem, 1.3vh); font-size: 1.1rem; line-height: 1.35; }
+.steps li { display: grid; grid-template-columns: 1.5rem 1fr; gap: .8rem; align-items: baseline; color: var(--felt-line); transition: color .3s; }
+.steps li::before { content: ""; width: 1.5rem; height: .75rem; background: currentColor; opacity: .45; transform: scaleX(.35); transform-origin: 0 50%; transition: transform .5s var(--ease), background-color .3s, opacity .3s; }
+.steps .now, .steps .past { color: #fff; }
+.steps .now { font-weight: 640; }
+.steps .now::before { background: var(--yellow); opacity: 1; animation: tug 1.1s ease-in-out infinite alternate; }
+.steps .past::before { transform: none; opacity: 1; background: #fff; }
+.wait:empty { display: none; }
+@keyframes tug { from { transform: scaleX(.4); } to { transform: scaleX(1); } }
+
+/* Words under the cards instead of beside them. table.js asks the same question. */
+@media (max-width: 860px) and (max-aspect-ratio: 1/1) {
+  .track { height: 500vh; }
+  .scene, .stage--working .scene { perspective: 1000px; perspective-origin: 50% 30%; }
+  .card { --cw: min(62vw, 336px); }
+  .caption { top: auto; bottom: max(1.8rem, env(safe-area-inset-bottom)); width: auto; right: var(--gutter); transform: translateY(var(--shift, 0px)); gap: 1rem; }
+  .caption p { max-width: 42ch; }
+  .caption h1 { font-size: clamp(2rem, min(10.7vw, 7.4vh), 4.4rem); }
+  .sum { gap: .8rem; }
+  .sum dt { font-size: 1rem; }
+  .sum dd { font-size: 3.4rem; }
+  .progress { top: auto; bottom: 2rem; transform: none; width: auto; right: var(--gutter); gap: 1rem; }
+  .steps { gap: .4rem; font-size: 1rem; }
+}
+
+/* Little room while a deck is checked: only the step it is at. */
+@media (max-height: 35rem), (max-width: 860px) and (max-aspect-ratio: 1/1) and (max-height: 44rem) { .steps li:not(.now) { display: none; } }
+
+/* A low window: the links are in the menu too, and there is no room for them twice. */
+@media (max-height: 35rem) and (min-aspect-ratio: 1/1) { .caption .aside { display: none; } }
+@media (max-height: 30rem) {
+  .caption { width: 44vw; }
+  .drop span { display: none; }
+  .caption p { font-size: .95rem; line-height: 1.35; }
+  .caption h2 { font-size: 1.7rem; }
+  .sum { gap: .7rem; }
+  .sum dd { font-size: 2.6rem; }
+  .drop { padding-block: .6rem; }
+  .progress { top: calc(50% + 1.8rem); width: 37vw; gap: .6rem; }
+  .progress h1 { font-size: 1.4rem; -webkit-line-clamp: 1; }
+  .progress .problem { font-size: .95rem; line-height: 1.35; padding: .5rem .8rem; }
+}
+
+/* Nothing to drag on a touch screen or a tiny window, so only the button is left. */
+@media (hover: none), (max-width: 22rem) {
+  .drop { border: 0; padding: 0; }
+  .drop span { display: none; }
+}

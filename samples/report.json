@@ -1,0 +1,4399 @@
+{
+ "deck": {
+  "id": "1b183fc1de6d5aca",
+  "name": "SEOmoz pitch deck, July 2011",
+  "pages": 36
+ },
+ "made": {
+  "at": "2026-12-24T12:54:23+00:00",
+  "models": [
+   "gemini-3.5-flash-lite"
+  ],
+  "search_model": "BAAI/bge-small-en-v1.5",
+  "seconds": 8.4,
+  "saved_answers": 10
+ },
+ "figures": [
+  {
+   "id": "revenue",
+   "title": "Revenue",
+   "best": {
+    "value": "~$10.8 million",
+    "label": "Current Revenue Run Rate",
+    "period": "June",
+    "kind": "actual",
+    "evidence": {
+     "page": 20,
+     "quote": "Current Revenue Run Rate (June) ~$10.8 million",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.1381,
+       0.2575,
+       0.4654,
+       0.0381
+      ],
+      [
+       0.6851,
+       0.2596,
+       0.1893,
+       0.0403
+      ]
+     ]
+    }
+   },
+   "others": [
+    {
+     "value": "$12 - $13 million",
+     "label": "Estimated Revenue",
+     "period": "2011",
+     "kind": "estimate",
+     "evidence": {
+      "page": 20,
+      "quote": "2011 Estimated Revenue $12 - $13 million",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.2642,
+        0.1451,
+        0.3405,
+        0.0381
+       ],
+       [
+        0.6851,
+        0.1429,
+        0.2242,
+        0.0403
+       ]
+      ]
+     }
+    },
+    {
+     "value": "$12,500,000",
+     "label": "Software Revenue",
+     "period": "2011",
+     "kind": "actual",
+     "evidence": {
+      "page": 3,
+      "quote": "2011 Software Revenue $12,500,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     }
+    },
+    {
+     "value": "$5,700,000",
+     "label": "Software Revenue",
+     "period": "2010",
+     "kind": "actual",
+     "evidence": {
+      "page": 3,
+      "quote": "2010 Software Revenue $5,700,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     }
+    },
+    {
+     "value": "$3,100,000",
+     "label": "Software Revenue",
+     "period": "2009",
+     "kind": "actual",
+     "evidence": {
+      "page": 3,
+      "quote": "2009 Software Revenue $3,100,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     }
+    },
+    {
+     "value": "$1,100,000",
+     "label": "Software Revenue",
+     "period": "2008",
+     "kind": "actual",
+     "evidence": {
+      "page": 3,
+      "quote": "2008 Software Revenue $1,100,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     }
+    }
+   ],
+   "note": "",
+   "lost_quotes": false
+  },
+  {
+   "id": "users",
+   "title": "Users",
+   "best": {
+    "value": "~13,500",
+    "label": "PRO Subscribers",
+    "period": "",
+    "kind": "actual",
+    "evidence": {
+     "page": 20,
+     "quote": "Number of PRO Subscribers ~13,500",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.2214,
+       0.3698,
+       0.387,
+       0.0382
+      ],
+      [
+       0.6851,
+       0.3724,
+       0.1112,
+       0.0381
+      ]
+     ]
+    }
+   },
+   "others": [
+    {
+     "value": "~300K",
+     "label": "Email Subscribers",
+     "period": "",
+     "kind": "actual",
+     "evidence": {
+      "page": 21,
+      "quote": "Email Subscribers ~300K",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.3626,
+        0.4822,
+        0.2459,
+        0.0381
+       ],
+       [
+        0.6851,
+        0.4831,
+        0.0891,
+        0.0381
+       ]
+      ]
+     }
+    },
+    {
+     "value": "10K+",
+     "label": "subscribers",
+     "period": "April of 2011",
+     "kind": "actual",
+     "evidence": {
+      "page": 3,
+      "quote": "April of 2011, we hit 1.2+MM visits/month and 10K+ subscribers",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.5303,
+        0.2461,
+        0.1782,
+        0.0333
+       ],
+       [
+        0.5568,
+        0.2861,
+        0.1253,
+        0.0333
+       ],
+       [
+        0.5308,
+        0.3262,
+        0.1774,
+        0.0334
+       ],
+       [
+        0.5313,
+        0.3662,
+        0.1707,
+        0.0333
+       ]
+      ]
+     }
+    }
+   ],
+   "note": "",
+   "lost_quotes": false
+  },
+  {
+   "id": "ask",
+   "title": "Funding ask",
+   "best": {
+    "value": "$20-$25 Million",
+    "label": "Raising",
+    "period": "",
+    "kind": "target",
+    "evidence": {
+     "page": 23,
+     "quote": "Raising: $20-$25 Million",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.273,
+       0.1954,
+       0.1506,
+       0.0521
+      ],
+      [
+       0.4767,
+       0.1924,
+       0.282,
+       0.0551
+      ]
+     ]
+    }
+   },
+   "others": [],
+   "note": "",
+   "lost_quotes": false
+  }
+ ],
+ "findings": [
+  {
+   "kind": "maths",
+   "title": "Subscribers times monthly revenue and 12 against revenue",
+   "calc": "13,500 × $93 × 12 = $15.1M",
+   "expected": "~$10.8 million",
+   "gap": 0.2832,
+   "evidence": [
+    {
+     "value": "~13,500",
+     "period": "2011",
+     "kind": "actual",
+     "page": 20,
+     "quote": "Number of PRO Subscribers ~13,500",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.2214,
+       0.3698,
+       0.387,
+       0.0382
+      ],
+      [
+       0.6851,
+       0.3724,
+       0.1112,
+       0.0381
+      ]
+     ]
+    },
+    {
+     "value": "~$93",
+     "period": "2011",
+     "kind": "actual",
+     "page": 20,
+     "quote": "Avg. Monthly Revenue / Subscriber ~$93",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.1252,
+       0.9295,
+       0.6286,
+       0.0403
+      ]
+     ]
+    },
+    {
+     "value": "~$10.8 million",
+     "period": "2011-06",
+     "kind": "actual",
+     "page": 20,
+     "quote": "Current Revenue Run Rate (June) ~$10.8 million",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.1381,
+       0.2575,
+       0.4654,
+       0.0381
+      ],
+      [
+       0.6851,
+       0.2596,
+       0.1893,
+       0.0403
+      ]
+     ]
+    }
+   ],
+   "severity": "high",
+   "explanation": "13,500 × $93 × 12 comes to about $15.1M. Slide 20 says ~$10.8 million.",
+   "id": "f1"
+  },
+  {
+   "kind": "conflict",
+   "metric": "gross margin",
+   "title": "Two values for gross margin",
+   "explanation": "Slide 3 says 83%+. Slide 21 says ~82%. Both are for 2011, so they can't both be right.",
+   "gap": 0.012,
+   "severity": "low",
+   "evidence": [
+    {
+     "value": "83%+",
+     "period": "2011",
+     "kind": "actual",
+     "page": 3,
+     "quote": "maintain margins of 83%+",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.5807,
+       0.1484,
+       0.2637,
+       0.0333
+      ]
+     ]
+    },
+    {
+     "value": "~82%",
+     "period": "2011",
+     "kind": "actual",
+     "page": 21,
+     "quote": "Gross Margins ~82%",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.4101,
+       0.5946,
+       0.1985,
+       0.0381
+      ],
+      [
+       0.6851,
+       0.5937,
+       0.0789,
+       0.0381
+      ]
+     ]
+    }
+   ],
+   "also": [],
+   "id": "f2"
+  },
+  {
+   "kind": "maths",
+   "title": "Software revenue growth, 2009 to 2010",
+   "calc": "$5,700,000 ÷ $3,100,000 = 1.84x",
+   "expected": "2X+",
+   "gap": 0.0806,
+   "evidence": [
+    {
+     "value": "$5,700,000",
+     "period": "2010",
+     "kind": "actual",
+     "page": 3,
+     "quote": "2010 Software Revenue $5,700,000",
+     "source": "picture",
+     "moved": false,
+     "boxes": []
+    },
+    {
+     "value": "$3,100,000",
+     "period": "2009",
+     "kind": "actual",
+     "page": 3,
+     "quote": "2009 Software Revenue $3,100,000",
+     "source": "picture",
+     "moved": false,
+     "boxes": []
+    },
+    {
+     "value": "2X+",
+     "period": "",
+     "kind": "other",
+     "page": 35,
+     "quote": "Proven record of 2X+ growth for 4 years",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.1767,
+       0.6001,
+       0.7391,
+       0.0521
+      ]
+     ]
+    }
+   ],
+   "severity": "low",
+   "explanation": "$5,700,000 ÷ $3,100,000 comes to about 1.84x. Slide 35 says 2X+.",
+   "ask_for": "audited financial statements for the past four years",
+   "id": "f3"
+  },
+  {
+   "kind": "claim",
+   "verdict": "no proof",
+   "title": "Almost no companies target the SMB market",
+   "explanation": "The deck asserts that very few companies are investing in this space and almost none target the SMB market, but offers no evidence or market analysis to support this statement.",
+   "ask_for": "competitor analysis showing lack of investment and SMB targeting",
+   "severity": "medium",
+   "evidence": [
+    {
+     "page": 10,
+     "quote": "Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.6772,
+       0.9201,
+       0.3071,
+       0.0278
+      ],
+      [
+       0.1267,
+       0.9535,
+       0.5736,
+       0.0278
+      ]
+     ]
+    }
+   ],
+   "proof": [],
+   "search": {
+    "question": "Almost no companies target the SMB market",
+    "queries": [
+     "Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+     "competitors in SMB market space"
+    ],
+    "chunks": [
+     {
+      "id": "p10-2",
+      "page": 10,
+      "text": "(Organicus Ninjitsu)\nThese challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+      "meaning": 0.768,
+      "words": 31.09,
+      "score": 1.0,
+      "used": false
+     },
+     {
+      "id": "p14-2",
+      "page": 14,
+      "text": "These challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.\nIdentifying HighROI Channels",
+      "meaning": 0.754,
+      "words": 30.73,
+      "score": 0.909,
+      "used": false
+     },
+     {
+      "id": "p14-1",
+      "page": 14,
+      "text": "Specific, Painful Web Marketing Tasks\nEach of these requires special tools, large amounts of manual labor or custom-built, in-house/agency solutions:\nResearching New Opportunities\nIdentifying High-ROI Channels\nPrioritizing + Managing Tasks\nFinding Errors + Problems\nOptimizing Existing Channels\nTraining New Marketers\nThese challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+      "meaning": 0.723,
+      "words": 23.02,
+      "score": 0.833,
+      "used": false
+     },
+     {
+      "id": "p15-1",
+      "page": 15,
+      "text": "Our Target Market",
+      "meaning": 0.705,
+      "words": 5.11,
+      "score": 0.714,
+      "used": false
+     },
+     {
+      "id": "p16-2",
+      "page": 16,
+      "text": "Moz has captured an estimated 5-10% of just these 2 circles to date\nToday, Moz focuses on just the red \"SEO\" circles. In the future, many more of these will become customer targets. (BTW - I cheated by using two bubbles for \"SEO\" - sorry about that Venn\nDiagram purists!)",
+      "meaning": 0.721,
+      "words": 4.01,
+      "score": 0.697,
+      "used": false
+     },
+     {
+      "id": "p17-1",
+      "page": 17,
+      "text": "We Help Marketers Who Focus on Organic\nExclusive\nHeavy\nModerate\nMinimal\nNone\nNone\nMinimal\nModerate\nStrong\nExpert\nLevel of Experience\nFocus on Organic Web Practices (SEO, social, blogs, video, local, etc.)\nMoz's Current Target Market\nWe believe we've captured ~5% of this market as paying customers and ~15% as registered members",
+      "meaning": 0.69,
+      "words": 7.09,
+      "score": 0.697,
+      "used": false
+     }
+    ]
+   },
+   "id": "f4"
+  },
+  {
+   "kind": "claim",
+   "verdict": "no proof",
+   "title": "Captured 5 to 10 percent of target market",
+   "explanation": "The deck explicitly presents this figure as an estimate without explaining how it was calculated.",
+   "ask_for": "calculation methodology for market capture estimates",
+   "severity": "medium",
+   "evidence": [
+    {
+     "page": 16,
+     "quote": "Moz has captured an estimated 5-10% of just these 2 circles to date",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.0356,
+       0.7462,
+       0.2177,
+       0.0333
+      ],
+      [
+       0.0217,
+       0.7863,
+       0.2455,
+       0.0334
+      ],
+      [
+       0.0307,
+       0.8263,
+       0.2215,
+       0.0333
+      ]
+     ]
+    }
+   ],
+   "proof": [],
+   "search": {
+    "question": "Captured 5 to 10 percent of target market",
+    "queries": [
+     "Moz has captured an estimated 5-10% of just these 2 circles to date",
+     "market share captured percentage"
+    ],
+    "chunks": [
+     {
+      "id": "p16-2",
+      "page": 16,
+      "text": "Moz has captured an estimated 5-10% of just these 2 circles to date\nToday, Moz focuses on just the red \"SEO\" circles. In the future, many more of these will become customer targets. (BTW - I cheated by using two bubbles for \"SEO\" - sorry about that Venn\nDiagram purists!)",
+      "meaning": 0.745,
+      "words": 22.46,
+      "score": 0.955,
+      "used": false
+     },
+     {
+      "id": "p16-1",
+      "page": 16,
+      "text": "Marketers\nPerformance Marketer (PPC, Display, Behavioral, Affiliate, etc)\nCorporate Web Marketers (paid + organic)\nSEO\nInbound Marketer\nBlogger\nSocial Media Expert\nSmall Business Owner\nSEO\nSEO\nWeb Startup Team\nWebdev (who does some marketing)\nOld School (non web) Marketers\nMoz has captured an estimated 5-10% of just these 2 circles to date",
+      "meaning": 0.702,
+      "words": 17.72,
+      "score": 0.871,
+      "used": false
+     },
+     {
+      "id": "p15-1",
+      "page": 15,
+      "text": "Our Target Market",
+      "meaning": 0.789,
+      "words": 5.11,
+      "score": 0.857,
+      "used": false
+     },
+     {
+      "id": "p17-1",
+      "page": 17,
+      "text": "We Help Marketers Who Focus on Organic\nExclusive\nHeavy\nModerate\nMinimal\nNone\nNone\nMinimal\nModerate\nStrong\nExpert\nLevel of Experience\nFocus on Organic Web Practices (SEO, social, blogs, video, local, etc.)\nMoz's Current Target Market\nWe believe we've captured ~5% of this market as paying customers and ~15% as registered members",
+      "meaning": 0.66,
+      "words": 6.34,
+      "score": 0.711,
+      "used": false
+     },
+     {
+      "id": "p13-2",
+      "page": 13,
+      "text": "Yelp\nWhy should a marketer log into 10+ sites/tools just to get the basic numbers they need to measure and improve their campaigns? Moz can (and should) put this all in one place.\nMany (75%+): Most (~50%): Some (~10%):",
+      "meaning": 0.644,
+      "words": 5.11,
+      "score": 0.662,
+      "used": false
+     },
+     {
+      "id": "p9-1",
+      "page": 9,
+      "text": "Organic Marketing is Under-Invested\nOrganic drives 90%+ of traffic (but garners only ~$5 billion of investment in 2011)\nSocial Networking\nSocial News\nPaid Advertising\nBlogs + Forums\nDirect/Type-In\nOther Referring Sites\nSearch\nPaid drives <10% of web traffic (but wins a whopping $31+ Billion of investment in 2011)\nPercent of Web Traffic from Various Sources to the Average Website",
+      "meaning": 0.64,
+      "words": 4.82,
+      "score": 0.583,
+      "used": false
+     },
+     {
+      "id": "p23-1",
+      "page": 23,
+      "text": "Raising: $20-$25 Million\nFounder Equity: $6-7 Million\nOnto Balance Sheet: $13-19 Million\nNew Board: 2 Investors (Michelle +1)\nNew Board: 2 Insiders (Rand +1)\nNew Board: 1 Independent (TBD)",
+      "meaning": 0.684,
+      "words": 2.45,
+      "score": 0.542,
+      "used": false
+     }
+    ]
+   },
+   "id": "f5"
+  },
+  {
+   "kind": "claim",
+   "verdict": "no proof",
+   "title": "Captured 5 percent as paying customers",
+   "explanation": "The deck states what the company believes, but provides no data or methodology to prove the captured market percentages.",
+   "ask_for": "market sizing and customer count proof",
+   "severity": "medium",
+   "evidence": [
+    {
+     "page": 17,
+     "quote": "We believe we’ve captured ~5% of this market as paying customers and ~15% as registered members",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.1267,
+       0.9342,
+       0.8515,
+       0.0278
+      ]
+     ]
+    }
+   ],
+   "proof": [],
+   "search": {
+    "question": "Captured 5 percent as paying customers",
+    "queries": [
+     "We believe we’ve captured ~5% of this market as paying customers and ~15% as registered members",
+     "paying customer market share percentage"
+    ],
+    "chunks": [
+     {
+      "id": "p17-1",
+      "page": 17,
+      "text": "We Help Marketers Who Focus on Organic\nExclusive\nHeavy\nModerate\nMinimal\nNone\nNone\nMinimal\nModerate\nStrong\nExpert\nLevel of Experience\nFocus on Organic Web Practices (SEO, social, blogs, video, local, etc.)\nMoz's Current Target Market\nWe believe we've captured ~5% of this market as paying customers and ~15% as registered members",
+      "meaning": 0.691,
+      "words": 27.05,
+      "score": 1.0,
+      "used": false
+     },
+     {
+      "id": "p16-2",
+      "page": 16,
+      "text": "Moz has captured an estimated 5-10% of just these 2 circles to date\nToday, Moz focuses on just the red \"SEO\" circles. In the future, many more of these will become customer targets. (BTW - I cheated by using two bubbles for \"SEO\" - sorry about that Venn\nDiagram purists!)",
+      "meaning": 0.684,
+      "words": 6.67,
+      "score": 0.871,
+      "used": false
+     },
+     {
+      "id": "p20-1",
+      "page": 20,
+      "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+      "meaning": 0.69,
+      "words": 2.03,
+      "score": 0.682,
+      "used": false
+     },
+     {
+      "id": "p9-1",
+      "page": 9,
+      "text": "Organic Marketing is Under-Invested\nOrganic drives 90%+ of traffic (but garners only ~$5 billion of investment in 2011)\nSocial Networking\nSocial News\nPaid Advertising\nBlogs + Forums\nDirect/Type-In\nOther Referring Sites\nSearch\nPaid drives <10% of web traffic (but wins a whopping $31+ Billion of investment in 2011)\nPercent of Web Traffic from Various Sources to the Average Website",
+      "meaning": 0.637,
+      "words": 4.82,
+      "score": 0.667,
+      "used": false
+     },
+     {
+      "id": "p15-1",
+      "page": 15,
+      "text": "Our Target Market",
+      "meaning": 0.679,
+      "words": 2.64,
+      "score": 0.662,
+      "used": false
+     },
+     {
+      "id": "p18-1",
+      "page": 18,
+      "text": "Immediate Customer Targets:\nThese titles/job functions represent our current (2011-13) targets:\nIn-House (~55% of current members)\nDirector of Marketing\nSEO Specialist\nSearch Marketer\nOnline Marketing Manager\nDirector of Growth\nInbound Marketer\nConsultant/Agency (~35% of current members)\nSEO Consultant\nOrganic Marketing Consultant\nSearch + Social Consultant\nWeb Marketing Consultant\nIndependent (~10% of current members)\nBlogger\nSocial Media Expert\nSite Owner\nWebmaster\nDomainer",
+      "meaning": 0.649,
+      "words": 4.69,
+      "score": 0.635,
+      "used": false
+     }
+    ]
+   },
+   "id": "f6"
+  },
+  {
+   "kind": "claim",
+   "verdict": "no proof",
+   "title": "Technology lead is very hard to catch",
+   "explanation": "The deck claims the technology lead is hard to catch, but provides no technical comparison or evidence regarding competitors.",
+   "ask_for": "technical benchmarking against competitors",
+   "severity": "medium",
+   "evidence": [
+    {
+     "page": 35,
+     "quote": "Our technology lead is very hard to catch",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.1767,
+       0.4018,
+       0.7563,
+       0.0522
+      ]
+     ]
+    }
+   ],
+   "proof": [],
+   "search": {
+    "question": "Technology lead is very hard to catch",
+    "queries": [
+     "Our technology lead is very hard to catch",
+     "technology advantage defensibility"
+    ],
+    "chunks": [
+     {
+      "id": "p35-1",
+      "page": 35,
+      "text": "#1:\nPassionate community of 300K+ marketers\n#2:\nOur technology lead is very hard to catch\n#3:\nProven record of 2X+ growth for 4 years\n#4:\nUnique, world-changing culture & attitude",
+      "meaning": 0.666,
+      "words": 16.12,
+      "score": 0.955,
+      "used": false
+     },
+     {
+      "id": "p10-2",
+      "page": 10,
+      "text": "(Organicus Ninjitsu)\nThese challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+      "meaning": 0.66,
+      "words": 2.58,
+      "score": 0.871,
+      "used": false
+     },
+     {
+      "id": "p14-2",
+      "page": 14,
+      "text": "These challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.\nIdentifying HighROI Channels",
+      "meaning": 0.636,
+      "words": 2.55,
+      "score": 0.729,
+      "used": false
+     },
+     {
+      "id": "p14-1",
+      "page": 14,
+      "text": "Specific, Painful Web Marketing Tasks\nEach of these requires special tools, large amounts of manual labor or custom-built, in-house/agency solutions:\nResearching New Opportunities\nIdentifying High-ROI Channels\nPrioritizing + Managing Tasks\nFinding Errors + Problems\nOptimizing Existing Channels\nTraining New Marketers\nThese challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+      "meaning": 0.616,
+      "words": 1.91,
+      "score": 0.607,
+      "used": false
+     },
+     {
+      "id": "p32-1",
+      "page": 32,
+      "text": "Sales/Marketing Investments\nOrganic\n(Grow Free Traffic)\nPaid Acquisition\n(PPC, Behavioral, Social, etc)\nBranding\n(Make Moz Known + Trusted)\nTechnology Investments\nWeb Crawl\n(Grow Breadth + Freshness)\nFresh Web\n(Compete w/ Google Alerts)\nSocial Graph\n(Map the Major Networks)\nProduct Investments\nLow Price Model\n($25/month for lighter use)\nMoz Alerts\n($10/mth competitor to G Alerts)\nClassifying the Web\n(Employing Human Raters)",
+      "meaning": 0.582,
+      "words": 2.38,
+      "score": 0.57,
+      "used": false
+     },
+     {
+      "id": "p28-1",
+      "page": 28,
+      "text": "Our Reputation Suffers Due to Missteps in Culture, Data Quality or Reliability",
+      "meaning": 0.696,
+      "words": 0.0,
+      "score": 0.5,
+      "used": false
+     }
+    ]
+   },
+   "id": "f7"
+  },
+  {
+   "kind": "claim",
+   "verdict": "partly backed up",
+   "title": "World leader in SEO Software",
+   "explanation": "The deck mentions the history of how the company became a leader in SEO software, but provides no evidence for the claim of being the world leader.",
+   "ask_for": "market share data proving world leadership in SEO software",
+   "severity": "low",
+   "evidence": [
+    {
+     "page": 1,
+     "quote": "How a tiny Mom + Son consultancy became the world leader in SEO Software",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.0434,
+       0.3984,
+       0.9205,
+       0.0444
+      ],
+      [
+       0.0296,
+       0.4651,
+       0.1214,
+       0.0444
+      ]
+     ]
+    }
+   ],
+   "proof": [],
+   "search": {
+    "question": "World leader in SEO Software",
+    "queries": [
+     "How a tiny Mom + Son consultancy became the world leader in SEO Software",
+     "market share SEO software leader"
+    ],
+    "chunks": [
+     {
+      "id": "p1-1",
+      "page": 1,
+      "text": "The Next Stage of Moz:\nHow a tiny Mom + Son consultancy became the world leader in SEO Software, and our roadmap to being Seattle's next $1 Billion company\nRand Fishkin, CEO & Co-founder, SEOmoz\nJuly 2011",
+      "meaning": 0.835,
+      "words": 27.73,
+      "score": 1.0,
+      "used": false
+     },
+     {
+      "id": "p17-1",
+      "page": 17,
+      "text": "We Help Marketers Who Focus on Organic\nExclusive\nHeavy\nModerate\nMinimal\nNone\nNone\nMinimal\nModerate\nStrong\nExpert\nLevel of Experience\nFocus on Organic Web Practices (SEO, social, blogs, video, local, etc.)\nMoz's Current Target Market\nWe believe we've captured ~5% of this market as paying customers and ~15% as registered members",
+      "meaning": 0.69,
+      "words": 3.63,
+      "score": 0.871,
+      "used": false
+     },
+     {
+      "id": "p16-2",
+      "page": 16,
+      "text": "Moz has captured an estimated 5-10% of just these 2 circles to date\nToday, Moz focuses on just the red \"SEO\" circles. In the future, many more of these will become customer targets. (BTW - I cheated by using two bubbles for \"SEO\" - sorry about that Venn\nDiagram purists!)",
+      "meaning": 0.677,
+      "words": 3.63,
+      "score": 0.769,
+      "used": false
+     },
+     {
+      "id": "p14-2",
+      "page": 14,
+      "text": "These challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.\nIdentifying HighROI Channels",
+      "meaning": 0.689,
+      "words": 3.53,
+      "score": 0.729,
+      "used": false
+     },
+     {
+      "id": "p10-2",
+      "page": 10,
+      "text": "(Organicus Ninjitsu)\nThese challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+      "meaning": 0.651,
+      "words": 4.25,
+      "score": 0.718,
+      "used": false
+     },
+     {
+      "id": "p2-1",
+      "page": 2,
+      "text": "A Little Moz History (now in color!)\n1981\nGillian (Rand's Mom) founds the company that will become SEOmoz\n1997\nRand starts working w/ Gillian building websites for small, local businesses\n2001\nRand drops out of UW, 2 classes from graduation to work full time w/ Gillian\n2004\nDeeply in debt, and failing to get traffic to clients' sites, Rand starts the SEOmoz Blog as part of learning the SEO process.",
+      "meaning": 0.665,
+      "words": 3.6,
+      "score": 0.646,
+      "used": false
+     }
+    ]
+   },
+   "id": "f8"
+  },
+  {
+   "kind": "claim",
+   "verdict": "partly backed up",
+   "title": "Organic drives 90 percent plus of traffic",
+   "explanation": "The deck states the traffic percentage and investment figures for 2011, but provides no source for these numbers.",
+   "ask_for": "independent source for traffic percentages and 2011 investment data",
+   "severity": "low",
+   "evidence": [
+    {
+     "page": 9,
+     "quote": "Organic drives 90%+ of traffic (but garners only ~$5 billion of investment in 2011)",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.0392,
+       0.2594,
+       0.204,
+       0.0444
+      ],
+      [
+       0.0374,
+       0.3127,
+       0.2,
+       0.0445
+      ],
+      [
+       0.0511,
+       0.364,
+       0.1783,
+       0.0333
+      ],
+      [
+       0.0712,
+       0.404,
+       0.1381,
+       0.0333
+      ],
+      [
+       0.0364,
+       0.444,
+       0.2021,
+       0.0333
+      ]
+     ]
+    }
+   ],
+   "proof": [],
+   "search": {
+    "question": "Organic drives 90 percent plus of traffic",
+    "queries": [
+     "Organic drives 90%+ of traffic (but garners only ~$5 billion of investment in 2011)",
+     "organic traffic percentage market investment"
+    ],
+    "chunks": [
+     {
+      "id": "p9-1",
+      "page": 9,
+      "text": "Organic Marketing is Under-Invested\nOrganic drives 90%+ of traffic (but garners only ~$5 billion of investment in 2011)\nSocial Networking\nSocial News\nPaid Advertising\nBlogs + Forums\nDirect/Type-In\nOther Referring Sites\nSearch\nPaid drives <10% of web traffic (but wins a whopping $31+ Billion of investment in 2011)\nPercent of Web Traffic from Various Sources to the Average Website",
+      "meaning": 0.853,
+      "words": 29.47,
+      "score": 1.0,
+      "used": false
+     },
+     {
+      "id": "p9-2",
+      "page": 9,
+      "text": "Percent of Web Traffic from Various Sources to the Average Website\nWeb Traffic is driven almost entirely by organic/earned media, yet nearly all of the investment in driving traffic to websites is through paid channels... This is an unsustainable dichotomy.\ninvestment in 2011) Paid drives",
+      "meaning": 0.829,
+      "words": 11.44,
+      "score": 0.909,
+      "used": false
+     },
+     {
+      "id": "p30-2",
+      "page": 30,
+      "text": "(Diretories 2.0? Mobile Photo-Sharing?)\nBecome the Default Productivity + Research\nSuite for Organic Web Marketers\nWhatever organic marketers are using to drive traffic and derive value, we'll help them measure,\nmonitor and improve it with a suite that's simple enough for anyone but powerful enough to support\nadvanced-expert level practitioners.",
+      "meaning": 0.733,
+      "words": 8.82,
+      "score": 0.75,
+      "used": false
+     },
+     {
+      "id": "p32-1",
+      "page": 32,
+      "text": "Sales/Marketing Investments\nOrganic\n(Grow Free Traffic)\nPaid Acquisition\n(PPC, Behavioral, Social, etc)\nBranding\n(Make Moz Known + Trusted)\nTechnology Investments\nWeb Crawl\n(Grow Breadth + Freshness)\nFresh Web\n(Compete w/ Google Alerts)\nSocial Graph\n(Map the Major Networks)\nProduct Investments\nLow Price Model\n($25/month for lighter use)\nMoz Alerts\n($10/mth competitor to G Alerts)\nClassifying the Web\n(Employing Human Raters)",
+      "meaning": 0.76,
+      "words": 5.41,
+      "score": 0.742,
+      "used": false
+     },
+     {
+      "id": "p12-1",
+      "page": 12,
+      "text": "Organic Web Marketing is Poorly Understood\nInvest in Content, Search, Social, Local and/or Participatory Online Channels\nMeasure Traffic and ROI Effectively\nRe-Invest in ROI-Positive Channels\nEarn Outsized Traffic/Branding/Customer Acquisition Rewards vs. Paid Marketing Channels\nEven those marketers who have an understanding of the process often get lost in the details or mired in the complexity of tying creative to metrics.\nRe-Invest in ROIPositive Channels",
+      "meaning": 0.776,
+      "words": 3.19,
+      "score": 0.667,
+      "used": false
+     },
+     {
+      "id": "p17-1",
+      "page": 17,
+      "text": "We Help Marketers Who Focus on Organic\nExclusive\nHeavy\nModerate\nMinimal\nNone\nNone\nMinimal\nModerate\nStrong\nExpert\nLevel of Experience\nFocus on Organic Web Practices (SEO, social, blogs, video, local, etc.)\nMoz's Current Target Market\nWe believe we've captured ~5% of this market as paying customers and ~15% as registered members",
+      "meaning": 0.746,
+      "words": 4.31,
+      "score": 0.651,
+      "used": false
+     }
+    ]
+   },
+   "id": "f9"
+  },
+  {
+   "kind": "claim",
+   "verdict": "partly backed up",
+   "title": "Paid drives under 10 percent of traffic",
+   "explanation": "The deck states the paid traffic and investment figures for 2011, but provides no source for the data.",
+   "ask_for": "independent source for paid traffic and investment data",
+   "severity": "low",
+   "evidence": [
+    {
+     "page": 9,
+     "quote": "Paid drives <10% of web traffic (but wins a whopping $31+ Billion of investment in 2011)",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.7874,
+       0.415,
+       0.158,
+       0.0444
+      ],
+      [
+       0.774,
+       0.4683,
+       0.1847,
+       0.0444
+      ],
+      [
+       0.8215,
+       0.5216,
+       0.0822,
+       0.0444
+      ],
+      [
+       0.753,
+       0.5729,
+       0.2246,
+       0.0333
+      ],
+      [
+       0.7899,
+       0.6129,
+       0.1511,
+       0.0333
+      ],
+      [
+       0.7615,
+       0.6529,
+       0.2021,
+       0.0333
+      ]
+     ]
+    }
+   ],
+   "proof": [],
+   "search": {
+    "question": "Paid drives under 10 percent of traffic",
+    "queries": [
+     "Paid drives <10% of web traffic (but wins a whopping $31+ Billion of investment in 2011)",
+     "paid traffic percentage web investment"
+    ],
+    "chunks": [
+     {
+      "id": "p9-1",
+      "page": 9,
+      "text": "Organic Marketing is Under-Invested\nOrganic drives 90%+ of traffic (but garners only ~$5 billion of investment in 2011)\nSocial Networking\nSocial News\nPaid Advertising\nBlogs + Forums\nDirect/Type-In\nOther Referring Sites\nSearch\nPaid drives <10% of web traffic (but wins a whopping $31+ Billion of investment in 2011)\nPercent of Web Traffic from Various Sources to the Average Website",
+      "meaning": 0.808,
+      "words": 30.51,
+      "score": 1.0,
+      "used": false
+     },
+     {
+      "id": "p9-2",
+      "page": 9,
+      "text": "Percent of Web Traffic from Various Sources to the Average Website\nWeb Traffic is driven almost entirely by organic/earned media, yet nearly all of the investment in driving traffic to websites is through paid channels... This is an unsustainable dichotomy.\ninvestment in 2011) Paid drives",
+      "meaning": 0.788,
+      "words": 13.15,
+      "score": 0.909,
+      "used": false
+     },
+     {
+      "id": "p32-1",
+      "page": 32,
+      "text": "Sales/Marketing Investments\nOrganic\n(Grow Free Traffic)\nPaid Acquisition\n(PPC, Behavioral, Social, etc)\nBranding\n(Make Moz Known + Trusted)\nTechnology Investments\nWeb Crawl\n(Grow Breadth + Freshness)\nFresh Web\n(Compete w/ Google Alerts)\nSocial Graph\n(Map the Major Networks)\nProduct Investments\nLow Price Model\n($25/month for lighter use)\nMoz Alerts\n($10/mth competitor to G Alerts)\nClassifying the Web\n(Employing Human Raters)",
+      "meaning": 0.763,
+      "words": 7.06,
+      "score": 0.801,
+      "used": false
+     },
+     {
+      "id": "p12-1",
+      "page": 12,
+      "text": "Organic Web Marketing is Poorly Understood\nInvest in Content, Search, Social, Local and/or Participatory Online Channels\nMeasure Traffic and ROI Effectively\nRe-Invest in ROI-Positive Channels\nEarn Outsized Traffic/Branding/Customer Acquisition Rewards vs. Paid Marketing Channels\nEven those marketers who have an understanding of the process often get lost in the details or mired in the complexity of tying creative to metrics.\nRe-Invest in ROIPositive Channels",
+      "meaning": 0.749,
+      "words": 4.19,
+      "score": 0.679,
+      "used": false
+     },
+     {
+      "id": "p10-1",
+      "page": 10,
+      "text": "It's a Data-Driven World and Efficiency is King\nDO MORE WITH LESS!\nWE NEED MORE FREE TRAFFIC, BUT IT ONLY SCALES W/ PEOPLE\nGIVEN THE RIGHT TOOLS + DATA, I CAN DO THE WORK OF 10!\nExecutives\n(Sealevelis HIPPOdronica)\nMarketing Managers\n(Stuckinnio Middlicom)\nWeb Marketers\n(Organicus Ninjitsu)",
+      "meaning": 0.7,
+      "words": 5.32,
+      "score": 0.651,
+      "used": false
+     },
+     {
+      "id": "p30-2",
+      "page": 30,
+      "text": "(Diretories 2.0? Mobile Photo-Sharing?)\nBecome the Default Productivity + Research\nSuite for Organic Web Marketers\nWhatever organic marketers are using to drive traffic and derive value, we'll help them measure,\nmonitor and improve it with a suite that's simple enough for anyone but powerful enough to support\nadvanced-expert level practitioners.",
+      "meaning": 0.66,
+      "words": 7.88,
+      "score": 0.602,
+      "used": false
+     }
+    ]
+   },
+   "id": "f10"
+  }
+ ],
+ "fine": {
+  "different_dates": [
+   {
+    "metric": "monthly visits",
+    "reason": "Different dates: 2007 and 2011.",
+    "places": [
+     {
+      "value": "250,000",
+      "period": "2007",
+      "kind": "actual",
+      "page": 3,
+      "quote": "2007 Monthly Visits 250,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     },
+     {
+      "value": "~1.25 million",
+      "period": "2011",
+      "kind": "actual",
+      "page": 21,
+      "quote": "Monthly Visits to Moz + OSE ~1.25 million",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.2214,
+        0.3698,
+        0.3874,
+        0.0382
+       ],
+       [
+        0.6851,
+        0.3724,
+        0.1723,
+        0.0381
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "sums": [
+   {
+    "kind": "maths",
+    "title": "Customers times price against yearly revenue",
+    "calc": "10K+ × $93 × 12 = $11.2M",
+    "expected": "~$10.8 million",
+    "gap": 0.0323,
+    "evidence": [
+     {
+      "value": "10K+",
+      "period": "2011-04",
+      "kind": "actual",
+      "page": 3,
+      "quote": "10K+ subscribers",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.5313,
+        0.3662,
+        0.1707,
+        0.0333
+       ]
+      ]
+     },
+     {
+      "value": "~$93",
+      "period": "2011",
+      "kind": "actual",
+      "page": 20,
+      "quote": "Avg. Monthly Revenue / Subscriber ~$93",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.1252,
+        0.9295,
+        0.6286,
+        0.0403
+       ]
+      ]
+     },
+     {
+      "value": "~$10.8 million",
+      "period": "2011-06",
+      "kind": "actual",
+      "page": 20,
+      "quote": "Current Revenue Run Rate (June) ~$10.8 million",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.1381,
+        0.2575,
+        0.4654,
+        0.0381
+       ],
+       [
+        0.6851,
+        0.2596,
+        0.1893,
+        0.0403
+       ]
+      ]
+     }
+    ],
+    "severity": "low",
+    "explanation": "10K+ × $93 × 12 comes to about $11.2M, which fits ~$10.8 million."
+   },
+   {
+    "kind": "maths",
+    "title": "Software revenue growth, 2007 to 2008",
+    "calc": "$1,100,000 ÷ $400,000 = 2.75x",
+    "expected": "2X+",
+    "gap": 0.2727,
+    "evidence": [
+     {
+      "value": "$1,100,000",
+      "period": "2008",
+      "kind": "actual",
+      "page": 3,
+      "quote": "2008 Software Revenue $1,100,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     },
+     {
+      "value": "$400,000",
+      "period": "2007",
+      "kind": "actual",
+      "page": 3,
+      "quote": "2007 Software Revenue $400,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     },
+     {
+      "value": "2X+",
+      "period": "",
+      "kind": "other",
+      "page": 35,
+      "quote": "Proven record of 2X+ growth for 4 years",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.1767,
+        0.6001,
+        0.7391,
+        0.0521
+       ]
+      ]
+     }
+    ],
+    "severity": "high",
+    "explanation": "$1,100,000 ÷ $400,000 comes to about 2.75x, which fits 2X+."
+   },
+   {
+    "kind": "maths",
+    "title": "Software revenue growth, 2008 to 2009",
+    "calc": "$3,100,000 ÷ $1,100,000 = 2.82x",
+    "expected": "2X+",
+    "gap": 0.2903,
+    "evidence": [
+     {
+      "value": "$3,100,000",
+      "period": "2009",
+      "kind": "actual",
+      "page": 3,
+      "quote": "2009 Software Revenue $3,100,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     },
+     {
+      "value": "$1,100,000",
+      "period": "2008",
+      "kind": "actual",
+      "page": 3,
+      "quote": "2008 Software Revenue $1,100,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     },
+     {
+      "value": "2X+",
+      "period": "",
+      "kind": "other",
+      "page": 35,
+      "quote": "Proven record of 2X+ growth for 4 years",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.1767,
+        0.6001,
+        0.7391,
+        0.0521
+       ]
+      ]
+     }
+    ],
+    "severity": "high",
+    "explanation": "$3,100,000 ÷ $1,100,000 comes to about 2.82x, which fits 2X+."
+   },
+   {
+    "kind": "maths",
+    "title": "Software revenue growth, 2010 to 2011",
+    "calc": "$12,500,000 ÷ $5,700,000 = 2.19x",
+    "expected": "2X+",
+    "gap": 0.088,
+    "evidence": [
+     {
+      "value": "$12,500,000",
+      "period": "2011",
+      "kind": "actual",
+      "page": 3,
+      "quote": "2011 Software Revenue $12,500,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     },
+     {
+      "value": "$5,700,000",
+      "period": "2010",
+      "kind": "actual",
+      "page": 3,
+      "quote": "2010 Software Revenue $5,700,000",
+      "source": "picture",
+      "moved": false,
+      "boxes": []
+     },
+     {
+      "value": "2X+",
+      "period": "",
+      "kind": "other",
+      "page": 35,
+      "quote": "Proven record of 2X+ growth for 4 years",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.1767,
+        0.6001,
+        0.7391,
+        0.0521
+       ]
+      ]
+     }
+    ],
+    "severity": "low",
+    "explanation": "$12,500,000 ÷ $5,700,000 comes to about 2.19x, which fits 2X+."
+   },
+   {
+    "kind": "maths",
+    "title": "Monthly revenue times months against lifetime value",
+    "calc": "$93 × 9 = $837",
+    "expected": "~$900",
+    "gap": 0.07,
+    "evidence": [
+     {
+      "value": "~$93",
+      "period": "2011",
+      "kind": "actual",
+      "page": 20,
+      "quote": "Avg. Monthly Revenue / Subscriber ~$93",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.1252,
+        0.9295,
+        0.6286,
+        0.0403
+       ]
+      ]
+     },
+     {
+      "value": "~9",
+      "period": "2011",
+      "kind": "actual",
+      "page": 20,
+      "quote": "~9 Months",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.6851,
+        0.7044,
+        0.1432,
+        0.0381
+       ]
+      ]
+     },
+     {
+      "value": "~$900",
+      "period": "2011",
+      "kind": "actual",
+      "page": 20,
+      "quote": "Avg. Customer Lifetime Value ~$900",
+      "source": "text",
+      "moved": false,
+      "boxes": [
+       [
+        0.203,
+        0.5946,
+        0.4012,
+        0.0381
+       ],
+       [
+        0.6851,
+        0.5915,
+        0.0857,
+        0.0403
+       ]
+      ]
+     }
+    ],
+    "severity": "low",
+    "explanation": "$93 × 9 comes to about $837, which fits ~$900."
+   }
+  ],
+  "claims": []
+ },
+ "gaps": [
+  {
+   "id": "team",
+   "title": "Who runs the company",
+   "status": "partly",
+   "evidence": {
+    "page": 1,
+    "quote": "Rand Fishkin, CEO & Co-founder, SEOmoz",
+    "source": "text",
+    "moved": false,
+    "boxes": [
+     [
+      0.2591,
+      0.9023,
+      0.4819,
+      0.0313
+     ]
+    ]
+   },
+   "still_unknown": "The deck names one founder but does not describe their background or past experience.",
+   "question": "What is the prior experience of the founding and leadership team?",
+   "search": {
+    "question": "Who runs the company",
+    "queries": [
+     "our team, founders, CEO, background, experience",
+     "board members and advisors"
+    ],
+    "chunks": [
+     {
+      "id": "p31-1",
+      "page": 31,
+      "text": "2 Year Team Roadmap from 40-100 Mozzers\nProduct\n(Design the Right Software)\nUser Experience\nDesign + UI\nSubject Matter Experts\nWireframing + Specs\nTesting / QA\nOperations\n(Make Moz Run Smoothly)\nFinancial + Accounting\nFacilities\nHR/Mozzer Happiness\nEngineering\n(Build Amazing $#*!)\nBroad Web Crawl\nRankings Data\nLocal Data\nSocial Data\nFront End / Web App\nFresh Web Data\nCustomer Success\n(Delight Moz Members)\nAPI & Higher-Tier Sales\nCustomer Service",
+      "meaning": 0.688,
+      "words": 4.26,
+      "score": 0.917,
+      "used": false
+     },
+     {
+      "id": "p23-1",
+      "page": 23,
+      "text": "Raising: $20-$25 Million\nFounder Equity: $6-7 Million\nOnto Balance Sheet: $13-19 Million\nNew Board: 2 Investors (Michelle +1)\nNew Board: 2 Insiders (Rand +1)\nNew Board: 1 Independent (TBD)",
+      "meaning": 0.672,
+      "words": 5.64,
+      "score": 0.909,
+      "used": false
+     },
+     {
+      "id": "p1-1",
+      "page": 1,
+      "text": "The Next Stage of Moz:\nHow a tiny Mom + Son consultancy became the world leader in SEO Software, and our roadmap to being Seattle's next $1 Billion company\nRand Fishkin, CEO & Co-founder, SEOmoz\nJuly 2011",
+      "meaning": 0.637,
+      "words": 6.97,
+      "score": 0.857,
+      "used": true
+     },
+     {
+      "id": "p31-2",
+      "page": 31,
+      "text": "Customer Service\nCustomer Outreach\nMarketing\n(Bring in Customers)\nContent/Media/Research\nCommunity Management\nPR / Press / Outreach\nEvents\nPaid Acquisition\nRetention\n(Keep PRO Members PRO)\nQuant + Cohort Analysis\nEmail + On-Site Messaging\nQ&A Assistance",
+      "meaning": 0.663,
+      "words": 2.5,
+      "score": 0.718,
+      "used": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "market",
+   "title": "Size of the market",
+   "status": "missing",
+   "evidence": null,
+   "still_unknown": "The deck does not provide a quantified total addressable market size with a source.",
+   "question": "What is the total addressable market size and what source supports it?",
+   "search": {
+    "question": "Size of the market",
+    "queries": [
+     "market size, total addressable market, TAM",
+     "industry spending, number of potential customers, source"
+    ],
+    "chunks": [
+     {
+      "id": "p8-1",
+      "page": 8,
+      "text": "Marketing Spend is Still Unbalanced vs. Behavior\nHistorical and Projected Advertising Spending by Media\nRadio\nInternet\nCable\nNewspaper\nBroadcast TV\nOther\nSource: FTI Consulting\nVia http://www.ftijournal.com/images/uploads/Journal_p6-7.pdf",
+      "meaning": 0.678,
+      "words": 5.61,
+      "score": 0.885,
+      "used": false
+     },
+     {
+      "id": "p20-1",
+      "page": 20,
+      "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+      "meaning": 0.663,
+      "words": 4.71,
+      "score": 0.718,
+      "used": false
+     },
+     {
+      "id": "p15-1",
+      "page": 15,
+      "text": "Our Target Market",
+      "meaning": 0.666,
+      "words": 2.64,
+      "score": 0.627,
+      "used": false
+     },
+     {
+      "id": "p10-2",
+      "page": 10,
+      "text": "(Organicus Ninjitsu)\nThese challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+      "meaning": 0.676,
+      "words": 1.9,
+      "score": 0.584,
+      "used": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "model",
+   "title": "How it makes money",
+   "status": "covered",
+   "evidence": {
+    "page": 20,
+    "quote": "Avg. Monthly Revenue / Subscriber ~$93",
+    "source": "text",
+    "moved": false,
+    "boxes": [
+     [
+      0.1252,
+      0.9295,
+      0.6286,
+      0.0403
+     ]
+    ]
+   },
+   "still_unknown": "",
+   "question": "",
+   "search": {
+    "question": "How it makes money",
+    "queries": [
+     "business model, pricing, commission, fee, subscription price",
+     "how we make money"
+    ],
+    "chunks": [
+     {
+      "id": "p32-1",
+      "page": 32,
+      "text": "Sales/Marketing Investments\nOrganic\n(Grow Free Traffic)\nPaid Acquisition\n(PPC, Behavioral, Social, etc)\nBranding\n(Make Moz Known + Trusted)\nTechnology Investments\nWeb Crawl\n(Grow Breadth + Freshness)\nFresh Web\n(Compete w/ Google Alerts)\nSocial Graph\n(Map the Major Networks)\nProduct Investments\nLow Price Model\n($25/month for lighter use)\nMoz Alerts\n($10/mth competitor to G Alerts)\nClassifying the Web\n(Employing Human Raters)",
+      "meaning": 0.725,
+      "words": 5.16,
+      "score": 0.955,
+      "used": false
+     },
+     {
+      "id": "p24-1",
+      "page": 24,
+      "text": "Business Risks",
+      "meaning": 0.643,
+      "words": 3.96,
+      "score": 0.655,
+      "used": false
+     },
+     {
+      "id": "p18-2",
+      "page": 18,
+      "text": "Domainer\nThese job titles/functions have the most direct use for our current software subscription.",
+      "meaning": 0.645,
+      "words": 3.78,
+      "score": 0.634,
+      "used": false
+     },
+     {
+      "id": "p5-2",
+      "page": 5,
+      "text": "Up until 2010, SEOmoz had never spent money directly to acquire customers! (No PPC, no ads, just conferences and content production, aka \"sweat marketing\") ☶\njust conferences and content production, aka “sweat marketing”) ",
+      "meaning": 0.622,
+      "words": 3.03,
+      "score": 0.518,
+      "used": false
+     },
+     {
+      "id": "p20-1",
+      "page": 20,
+      "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+      "meaning": 0.726,
+      "words": 0.0,
+      "score": 0.5,
+      "used": true
+     }
+    ]
+   }
+  },
+  {
+   "id": "growth",
+   "title": "Growth so far",
+   "status": "covered",
+   "evidence": {
+    "page": 3,
+    "quote": "2007 Software Revenue $400,000 2008 Software Revenue $1,100,000",
+    "source": "picture",
+    "moved": false,
+    "boxes": []
+   },
+   "still_unknown": "",
+   "question": "",
+   "search": {
+    "question": "Growth so far",
+    "queries": [
+     "revenue by year, growth, traction",
+     "users and customers over time"
+    ],
+    "chunks": [
+     {
+      "id": "p3-1",
+      "page": 3,
+      "text": "2007 Software Revenue $400,000\n2008 Software Revenue $1,100,000\n2009 Software Revenue $3,100,000\n2010 Software Revenue $5,700,000\n2011 Software Revenue $12,500,000\n2007 Consulting Revenue $375,000\n2008 Consulting Revenue $300,000\n2009 Consulting Revenue $900,000\n2010 Consulting Revenue $-\n2011 Consulting Revenue $-\n2007 Monthly Visits 250,000\n2008 Monthly Visits 400,000\n2009 Monthly Visits 550,000\n2010 Monthly Visits 700,000\n2011 Monthly Visits 1,250,000",
+      "meaning": 0.701,
+      "words": 5.28,
+      "score": 0.955,
+      "used": true
+     },
+     {
+      "id": "p20-1",
+      "page": 20,
+      "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+      "meaning": 0.711,
+      "words": 4.09,
+      "score": 0.857,
+      "used": false
+     },
+     {
+      "id": "p3-2",
+      "page": 3,
+      "text": "2011 Monthly Visits 1,250,000\nWe took one round of financing in 2007; $1.1MM from Ignition + Curious Office\nIn 2009, we dropped consulting entirely\nApril of 2011, we hit 1.2+MM visits/month and 10K+ subscribers\n2011 will be our first 8 figure year, and we maintain margins of 83%+\nMore about our history http://www.seomoz.org/blog/the-story-of-seomoz",
+      "meaning": 0.689,
+      "words": 4.24,
+      "score": 0.769,
+      "used": false
+     },
+     {
+      "id": "p29-1",
+      "page": 29,
+      "text": "Use of Funds / Growth Opportunities\n2011-2012",
+      "meaning": 0.695,
+      "words": 3.09,
+      "score": 0.75,
+      "used": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "winning",
+   "title": "What a new customer costs",
+   "status": "covered",
+   "evidence": {
+    "page": 20,
+    "quote": "Avg. Cost of Paid Acquisition ~$100",
+    "source": "text",
+    "moved": false,
+    "boxes": [
+     [
+      0.2147,
+      0.8193,
+      0.3899,
+      0.0381
+     ],
+     [
+      0.6851,
+      0.8189,
+      0.0857,
+      0.0403
+     ]
+    ]
+   },
+   "still_unknown": "",
+   "question": "",
+   "search": {
+    "question": "What a new customer costs",
+    "queries": [
+     "customer acquisition cost, CAC, cost of paid acquisition",
+     "marketing channels, how we get customers"
+    ],
+    "chunks": [
+     {
+      "id": "p12-1",
+      "page": 12,
+      "text": "Organic Web Marketing is Poorly Understood\nInvest in Content, Search, Social, Local and/or Participatory Online Channels\nMeasure Traffic and ROI Effectively\nRe-Invest in ROI-Positive Channels\nEarn Outsized Traffic/Branding/Customer Acquisition Rewards vs. Paid Marketing Channels\nEven those marketers who have an understanding of the process often get lost in the details or mired in the complexity of tying creative to metrics.\nRe-Invest in ROIPositive Channels",
+      "meaning": 0.709,
+      "words": 8.41,
+      "score": 1.0,
+      "used": false
+     },
+     {
+      "id": "p20-1",
+      "page": 20,
+      "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+      "meaning": 0.706,
+      "words": 8.17,
+      "score": 0.909,
+      "used": true
+     },
+     {
+      "id": "p14-2",
+      "page": 14,
+      "text": "These challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.\nIdentifying HighROI Channels",
+      "meaning": 0.696,
+      "words": 3.72,
+      "score": 0.75,
+      "used": false
+     },
+     {
+      "id": "p31-2",
+      "page": 31,
+      "text": "Customer Service\nCustomer Outreach\nMarketing\n(Bring in Customers)\nContent/Media/Research\nCommunity Management\nPR / Press / Outreach\nEvents\nPaid Acquisition\nRetention\n(Keep PRO Members PRO)\nQuant + Cohort Analysis\nEmail + On-Site Messaging\nQ&A Assistance",
+      "meaning": 0.674,
+      "words": 6.1,
+      "score": 0.729,
+      "used": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "staying",
+   "title": "Whether customers stay",
+   "status": "covered",
+   "evidence": {
+    "page": 21,
+    "quote": "Churn Rate in 1st 2 Paid Months ~25%",
+    "source": "text",
+    "moved": false,
+    "boxes": [
+     [
+      0.1727,
+      0.2551,
+      0.4337,
+      0.0405
+     ],
+     [
+      0.6851,
+      0.2618,
+      0.0789,
+      0.0381
+     ]
+    ]
+   },
+   "still_unknown": "",
+   "question": "",
+   "search": {
+    "question": "Whether customers stay",
+    "queries": [
+     "churn rate, retention, cancel",
+     "customer life in months, repeat customers, lifetime value"
+    ],
+    "chunks": [
+     {
+      "id": "p21-1",
+      "page": 21,
+      "text": "% of Free Trials Converting to Paid ~57%\nChurn Rate in 1st 2 Paid Months ~25%\nMonthly Visits to Moz + OSE ~1.25 million\nEmail Subscribers ~300K\nGross Margins ~82%\nEstimated Net Profit in 2011 ~$1 million\nStaffing Costs ~$650K / Month\nCrawling, Serving, Hosting + Processing ~$180K / Month",
+      "meaning": 0.716,
+      "words": 5.76,
+      "score": 0.955,
+      "used": true
+     },
+     {
+      "id": "p20-1",
+      "page": 20,
+      "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+      "meaning": 0.673,
+      "words": 12.8,
+      "score": 0.917,
+      "used": false
+     },
+     {
+      "id": "p31-2",
+      "page": 31,
+      "text": "Customer Service\nCustomer Outreach\nMarketing\n(Bring in Customers)\nContent/Media/Research\nCommunity Management\nPR / Press / Outreach\nEvents\nPaid Acquisition\nRetention\n(Keep PRO Members PRO)\nQuant + Cohort Analysis\nEmail + On-Site Messaging\nQ&A Assistance",
+      "meaning": 0.702,
+      "words": 3.29,
+      "score": 0.871,
+      "used": false
+     },
+     {
+      "id": "p31-1",
+      "page": 31,
+      "text": "2 Year Team Roadmap from 40-100 Mozzers\nProduct\n(Design the Right Software)\nUser Experience\nDesign + UI\nSubject Matter Experts\nWireframing + Specs\nTesting / QA\nOperations\n(Make Moz Run Smoothly)\nFinancial + Accounting\nFacilities\nHR/Mozzer Happiness\nEngineering\n(Build Amazing $#*!)\nBroad Web Crawl\nRankings Data\nLocal Data\nSocial Data\nFront End / Web App\nFresh Web Data\nCustomer Success\n(Delight Moz Members)\nAPI & Higher-Tier Sales\nCustomer Service",
+      "meaning": 0.651,
+      "words": 1.79,
+      "score": 0.646,
+      "used": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "costs",
+   "title": "Costs and profit",
+   "status": "covered",
+   "evidence": {
+    "page": 21,
+    "quote": "Estimated Net Profit in 2011 ~$1 million",
+    "source": "text",
+    "moved": false,
+    "boxes": [
+     [
+      0.2307,
+      0.7069,
+      0.378,
+      0.0382
+     ],
+     [
+      0.6851,
+      0.7022,
+      0.1467,
+      0.0403
+     ]
+    ]
+   },
+   "still_unknown": "",
+   "question": "",
+   "search": {
+    "question": "Costs and profit",
+    "queries": [
+     "gross margin, costs, expenses, burn rate, runway",
+     "net profit, loss, EBITDA, staffing costs"
+    ],
+    "chunks": [
+     {
+      "id": "p21-1",
+      "page": 21,
+      "text": "% of Free Trials Converting to Paid ~57%\nChurn Rate in 1st 2 Paid Months ~25%\nMonthly Visits to Moz + OSE ~1.25 million\nEmail Subscribers ~300K\nGross Margins ~82%\nEstimated Net Profit in 2011 ~$1 million\nStaffing Costs ~$650K / Month\nCrawling, Serving, Hosting + Processing ~$180K / Month",
+      "meaning": 0.7,
+      "words": 11.96,
+      "score": 1.0,
+      "used": true
+     },
+     {
+      "id": "p3-2",
+      "page": 3,
+      "text": "2011 Monthly Visits 1,250,000\nWe took one round of financing in 2007; $1.1MM from Ignition + Curious Office\nIn 2009, we dropped consulting entirely\nApril of 2011, we hit 1.2+MM visits/month and 10K+ subscribers\n2011 will be our first 8 figure year, and we maintain margins of 83%+\nMore about our history http://www.seomoz.org/blog/the-story-of-seomoz",
+      "meaning": 0.646,
+      "words": 2.51,
+      "score": 0.801,
+      "used": false
+     },
+     {
+      "id": "p20-1",
+      "page": 20,
+      "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+      "meaning": 0.64,
+      "words": 5.36,
+      "score": 0.788,
+      "used": false
+     },
+     {
+      "id": "p3-1",
+      "page": 3,
+      "text": "2007 Software Revenue $400,000\n2008 Software Revenue $1,100,000\n2009 Software Revenue $3,100,000\n2010 Software Revenue $5,700,000\n2011 Software Revenue $12,500,000\n2007 Consulting Revenue $375,000\n2008 Consulting Revenue $300,000\n2009 Consulting Revenue $900,000\n2010 Consulting Revenue $-\n2011 Consulting Revenue $-\n2007 Monthly Visits 250,000\n2008 Monthly Visits 400,000\n2009 Monthly Visits 550,000\n2010 Monthly Visits 700,000\n2011 Monthly Visits 1,250,000",
+      "meaning": 0.653,
+      "words": 0.0,
+      "score": 0.455,
+      "used": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "rivals",
+   "title": "Competitors",
+   "status": "missing",
+   "evidence": null,
+   "still_unknown": "The deck does not name specific competitors or state how the company differentiates from them.",
+   "question": "Who are your main competitors and how do you differentiate from them?",
+   "search": {
+    "question": "Competitors",
+    "queries": [
+     "competitors, competition, alternatives",
+     "how we are different, competitive advantage"
+    ],
+    "chunks": [
+     {
+      "id": "p32-1",
+      "page": 32,
+      "text": "Sales/Marketing Investments\nOrganic\n(Grow Free Traffic)\nPaid Acquisition\n(PPC, Behavioral, Social, etc)\nBranding\n(Make Moz Known + Trusted)\nTechnology Investments\nWeb Crawl\n(Grow Breadth + Freshness)\nFresh Web\n(Compete w/ Google Alerts)\nSocial Graph\n(Map the Major Networks)\nProduct Investments\nLow Price Model\n($25/month for lighter use)\nMoz Alerts\n($10/mth competitor to G Alerts)\nClassifying the Web\n(Employing Human Raters)",
+      "meaning": 0.647,
+      "words": 2.78,
+      "score": 0.857,
+      "used": false
+     },
+     {
+      "id": "p33-1",
+      "page": 33,
+      "text": "Potential Acquisitions\nGinzaMetrics\nCrowdbooster\nTweetStats\nIn ur Tweets, Graphin' Your Stats!\ndistilled\npure website expertise\nfollowerwonk\ngetlisted.org\nAUDIENCEWISE\nSEOGADGET\nontolo\nSEER\nINTERACTIVE",
+      "meaning": 0.682,
+      "words": 0.0,
+      "score": 0.5,
+      "used": false
+     },
+     {
+      "id": "p16-2",
+      "page": 16,
+      "text": "Moz has captured an estimated 5-10% of just these 2 circles to date\nToday, Moz focuses on just the red \"SEO\" circles. In the future, many more of these will become customer targets. (BTW - I cheated by using two bubbles for \"SEO\" - sorry about that Venn\nDiagram purists!)",
+      "meaning": 0.673,
+      "words": 0.0,
+      "score": 0.455,
+      "used": false
+     },
+     {
+      "id": "p31-2",
+      "page": 31,
+      "text": "Customer Service\nCustomer Outreach\nMarketing\n(Bring in Customers)\nContent/Media/Research\nCommunity Management\nPR / Press / Outreach\nEvents\nPaid Acquisition\nRetention\n(Keep PRO Members PRO)\nQuant + Cohort Analysis\nEmail + On-Site Messaging\nQ&A Assistance",
+      "meaning": 0.658,
+      "words": 0.0,
+      "score": 0.417,
+      "used": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "spending",
+   "title": "Use of the money",
+   "status": "partly",
+   "evidence": {
+    "page": 23,
+    "quote": "Onto Balance Sheet: $13-19 Million",
+    "source": "text",
+    "moved": false,
+    "boxes": [
+     [
+      0.041,
+      0.5218,
+      0.384,
+      0.0522
+     ],
+     [
+      0.4767,
+      0.5189,
+      0.259,
+      0.0551
+     ]
+    ]
+   },
+   "still_unknown": "The deck states how much goes onto the balance sheet but lacks a detailed budget breakdown.",
+   "question": "How will the funds from this round be specifically allocated across different departments?",
+   "search": {
+    "question": "Use of the money",
+    "queries": [
+     "use of funds, how we will spend the investment",
+     "hiring plan, marketing budget, balance sheet, new capital"
+    ],
+    "chunks": [
+     {
+      "id": "p29-1",
+      "page": 29,
+      "text": "Use of Funds / Growth Opportunities\n2011-2012",
+      "meaning": 0.795,
+      "words": 6.8,
+      "score": 0.955,
+      "used": false
+     },
+     {
+      "id": "p23-1",
+      "page": 23,
+      "text": "Raising: $20-$25 Million\nFounder Equity: $6-7 Million\nOnto Balance Sheet: $13-19 Million\nNew Board: 2 Investors (Michelle +1)\nNew Board: 2 Insiders (Rand +1)\nNew Board: 1 Independent (TBD)",
+      "meaning": 0.736,
+      "words": 10.08,
+      "score": 0.917,
+      "used": true
+     },
+     {
+      "id": "p32-1",
+      "page": 32,
+      "text": "Sales/Marketing Investments\nOrganic\n(Grow Free Traffic)\nPaid Acquisition\n(PPC, Behavioral, Social, etc)\nBranding\n(Make Moz Known + Trusted)\nTechnology Investments\nWeb Crawl\n(Grow Breadth + Freshness)\nFresh Web\n(Compete w/ Google Alerts)\nSocial Graph\n(Map the Major Networks)\nProduct Investments\nLow Price Model\n($25/month for lighter use)\nMoz Alerts\n($10/mth competitor to G Alerts)\nClassifying the Web\n(Employing Human Raters)",
+      "meaning": 0.649,
+      "words": 4.67,
+      "score": 0.774,
+      "used": false
+     },
+     {
+      "id": "p22-1",
+      "page": 22,
+      "text": "Planned Investment Round",
+      "meaning": 0.759,
+      "words": 2.99,
+      "score": 0.718,
+      "used": false
+     }
+    ]
+   }
+  },
+  {
+   "id": "goal",
+   "title": "What the money will achieve",
+   "status": "partly",
+   "evidence": {
+    "page": 1,
+    "quote": "roadmap to being Seattle’s next $1 Billion company",
+    "source": "text",
+    "moved": false,
+    "boxes": [
+     [
+      0.2793,
+      0.4649,
+      0.6908,
+      0.0447
+     ]
+    ]
+   },
+   "still_unknown": "The deck mentions a long term vision but lacks a concrete milestone target for this round.",
+   "question": "What specific operational or financial milestones will this funding round achieve?",
+   "search": {
+    "question": "What the money will achieve",
+    "queries": [
+     "milestones, roadmap, goals for the next 12 months",
+     "forecast, projections, targets after the round"
+    ],
+    "chunks": [
+     {
+      "id": "p22-1",
+      "page": 22,
+      "text": "Planned Investment Round",
+      "meaning": 0.775,
+      "words": 3.9,
+      "score": 0.917,
+      "used": false
+     },
+     {
+      "id": "p1-1",
+      "page": 1,
+      "text": "The Next Stage of Moz:\nHow a tiny Mom + Son consultancy became the world leader in SEO Software, and our roadmap to being Seattle's next $1 Billion company\nRand Fishkin, CEO & Co-founder, SEOmoz\nJuly 2011",
+      "meaning": 0.63,
+      "words": 6.79,
+      "score": 0.778,
+      "used": true
+     },
+     {
+      "id": "p31-2",
+      "page": 31,
+      "text": "Customer Service\nCustomer Outreach\nMarketing\n(Bring in Customers)\nContent/Media/Research\nCommunity Management\nPR / Press / Outreach\nEvents\nPaid Acquisition\nRetention\n(Keep PRO Members PRO)\nQuant + Cohort Analysis\nEmail + On-Site Messaging\nQ&A Assistance",
+      "meaning": 0.696,
+      "words": 2.5,
+      "score": 0.767,
+      "used": false
+     },
+     {
+      "id": "p23-1",
+      "page": 23,
+      "text": "Raising: $20-$25 Million\nFounder Equity: $6-7 Million\nOnto Balance Sheet: $13-19 Million\nNew Board: 2 Investors (Michelle +1)\nNew Board: 2 Insiders (Rand +1)\nNew Board: 1 Independent (TBD)",
+      "meaning": 0.652,
+      "words": 2.58,
+      "score": 0.667,
+      "used": false
+     }
+    ]
+   }
+  }
+ ],
+ "numbers": [
+  {
+   "metric": "Gross margin",
+   "value": "83%+",
+   "period": "2011",
+   "kind": "actual",
+   "page": 3,
+   "quote": "maintain margins of 83%+",
+   "source": "text",
+   "boxes": [
+    [
+     0.5807,
+     0.1484,
+     0.2637,
+     0.0333
+    ]
+   ],
+   "finding": "f2"
+  },
+  {
+   "metric": "Gross margin",
+   "value": "~82%",
+   "period": "2011",
+   "kind": "actual",
+   "page": 21,
+   "quote": "Gross Margins ~82%",
+   "source": "text",
+   "boxes": [
+    [
+     0.4101,
+     0.5946,
+     0.1985,
+     0.0381
+    ],
+    [
+     0.6851,
+     0.5937,
+     0.0789,
+     0.0381
+    ]
+   ],
+   "finding": "f2"
+  },
+  {
+   "metric": "Software revenue",
+   "value": "$400,000",
+   "period": "2007",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2007 Software Revenue $400,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Software revenue",
+   "value": "$1,100,000",
+   "period": "2008",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2008 Software Revenue $1,100,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Software revenue",
+   "value": "$3,100,000",
+   "period": "2009",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2009 Software Revenue $3,100,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": "f3"
+  },
+  {
+   "metric": "Software revenue",
+   "value": "$5,700,000",
+   "period": "2010",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2010 Software Revenue $5,700,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": "f3"
+  },
+  {
+   "metric": "Software revenue",
+   "value": "$12,500,000",
+   "period": "2011",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2011 Software Revenue $12,500,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Average monthly revenue per subscriber",
+   "value": "~$93",
+   "period": "2011",
+   "kind": "actual",
+   "page": 20,
+   "quote": "Avg. Monthly Revenue / Subscriber ~$93",
+   "source": "text",
+   "boxes": [
+    [
+     0.1252,
+     0.9295,
+     0.6286,
+     0.0403
+    ]
+   ],
+   "finding": "f1"
+  },
+  {
+   "metric": "Paying subscribers",
+   "value": "10K+",
+   "period": "April 2011",
+   "kind": "actual",
+   "page": 3,
+   "quote": "10K+ subscribers",
+   "source": "text",
+   "boxes": [
+    [
+     0.5313,
+     0.3662,
+     0.1707,
+     0.0333
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Paying subscribers",
+   "value": "~13,500",
+   "period": "2011",
+   "kind": "actual",
+   "page": 20,
+   "quote": "Number of PRO Subscribers ~13,500",
+   "source": "text",
+   "boxes": [
+    [
+     0.2214,
+     0.3698,
+     0.387,
+     0.0382
+    ],
+    [
+     0.6851,
+     0.3724,
+     0.1112,
+     0.0381
+    ]
+   ],
+   "finding": "f1"
+  },
+  {
+   "metric": "Revenue run rate",
+   "value": "~$10.8 million",
+   "period": "June 2011",
+   "kind": "actual",
+   "page": 20,
+   "quote": "Current Revenue Run Rate (June) ~$10.8 million",
+   "source": "text",
+   "boxes": [
+    [
+     0.1381,
+     0.2575,
+     0.4654,
+     0.0381
+    ],
+    [
+     0.6851,
+     0.2596,
+     0.1893,
+     0.0403
+    ]
+   ],
+   "finding": "f1"
+  },
+  {
+   "metric": "Company valuation target",
+   "value": "$1 Billion",
+   "period": "2011",
+   "kind": "target",
+   "page": 1,
+   "quote": "Software, and our roadmap to being Seattle’s next $1 Billion company",
+   "source": "text",
+   "boxes": [
+    [
+     0.0296,
+     0.4649,
+     0.9405,
+     0.0447
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Company valuation target",
+   "value": "$1 billion+",
+   "period": "",
+   "kind": "target",
+   "page": 36,
+   "quote": "Seattle’s next $1 billion+ company, and we’d",
+   "source": "text",
+   "boxes": [
+    [
+     0.0848,
+     0.3968,
+     0.7638,
+     0.052
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Investment amount",
+   "value": "$1.1M",
+   "period": "November 2007",
+   "kind": "actual",
+   "page": 2,
+   "quote": "investment of $1.1M",
+   "source": "text",
+   "boxes": [
+    [
+     0.5045,
+     0.3312,
+     0.1408,
+     0.0222
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Investment amount",
+   "value": "$1.1MM",
+   "period": "2007",
+   "kind": "actual",
+   "page": 3,
+   "quote": "financing in 2007; $1.1MM",
+   "source": "text",
+   "boxes": [
+    [
+     0.1883,
+     0.2861,
+     0.2735,
+     0.0333
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Personal debt",
+   "value": "under $500K",
+   "period": "",
+   "kind": "actual",
+   "page": 2,
+   "quote": "under $500K in personal debt",
+   "source": "text",
+   "boxes": [
+    [
+     0.6523,
+     0.913,
+     0.301,
+     0.0333
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Software subscription price",
+   "value": "$39",
+   "period": "February 2007",
+   "kind": "price",
+   "page": 2,
+   "quote": "“PRO” for $39/month",
+   "source": "text",
+   "boxes": [
+    [
+     0.3768,
+     0.7687,
+     0.1465,
+     0.0223
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Software subscription price",
+   "value": "$99",
+   "period": "September 2010",
+   "kind": "price",
+   "page": 2,
+   "quote": "Prices rise to $99 / $499 /",
+   "source": "text",
+   "boxes": [
+    [
+     0.713,
+     0.3576,
+     0.1739,
+     0.0222
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Software subscription price",
+   "value": "$499",
+   "period": "September 2010",
+   "kind": "price",
+   "page": 2,
+   "quote": "Prices rise to $99 / $499 /",
+   "source": "text",
+   "boxes": [
+    [
+     0.713,
+     0.3576,
+     0.1739,
+     0.0222
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Software subscription price",
+   "value": "$1999",
+   "period": "September 2010",
+   "kind": "price",
+   "page": 2,
+   "quote": "$1999 per month.",
+   "source": "text",
+   "boxes": [
+    [
+     0.739,
+     0.3843,
+     0.1221,
+     0.0222
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Software subscription price",
+   "value": "$25",
+   "period": "",
+   "kind": "target",
+   "page": 32,
+   "quote": "$25/month for lighter use",
+   "source": "text",
+   "boxes": [
+    [
+     0.0492,
+     0.7977,
+     0.2181,
+     0.0278
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Software subscription price",
+   "value": "$10",
+   "period": "",
+   "kind": "target",
+   "page": 32,
+   "quote": "$10/mth competitor to G Alerts",
+   "source": "text",
+   "boxes": [
+    [
+     0.3705,
+     0.7967,
+     0.2674,
+     0.0278
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Consulting revenue",
+   "value": "$375,000",
+   "period": "2007",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2007 Consulting Revenue $375,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Consulting revenue",
+   "value": "$300,000",
+   "period": "2008",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2008 Consulting Revenue $300,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Consulting revenue",
+   "value": "$900,000",
+   "period": "2009",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2009 Consulting Revenue $900,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Monthly visits",
+   "value": "250,000",
+   "period": "2007",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2007 Monthly Visits 250,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Monthly visits",
+   "value": "400,000",
+   "period": "2008",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2007 Software Revenue $400,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Monthly visits",
+   "value": "550,000",
+   "period": "2009",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2009 Monthly Visits 550,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Monthly visits",
+   "value": "700,000",
+   "period": "2010",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2010 Monthly Visits 700,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Monthly visits",
+   "value": "1,250,000",
+   "period": "2011",
+   "kind": "actual",
+   "page": 3,
+   "quote": "2011 Monthly Visits 1,250,000",
+   "source": "picture",
+   "boxes": [],
+   "finding": ""
+  },
+  {
+   "metric": "Monthly visits",
+   "value": "1.2+MM",
+   "period": "April 2011",
+   "kind": "actual",
+   "page": 3,
+   "quote": "1.2+MM visits/month",
+   "source": "text",
+   "boxes": [
+    [
+     0.5897,
+     0.2861,
+     0.0925,
+     0.0333
+    ],
+    [
+     0.5308,
+     0.3262,
+     0.128,
+     0.0334
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Monthly visits",
+   "value": "~1.25 million",
+   "period": "2011",
+   "kind": "actual",
+   "page": 21,
+   "quote": "Monthly Visits to Moz + OSE ~1.25 million",
+   "source": "text",
+   "boxes": [
+    [
+     0.2214,
+     0.3698,
+     0.3874,
+     0.0382
+    ],
+    [
+     0.6851,
+     0.3724,
+     0.1723,
+     0.0381
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Market share captured",
+   "value": "5-10%",
+   "period": "",
+   "kind": "actual",
+   "page": 16,
+   "quote": "estimated 5-10% of just",
+   "source": "text",
+   "boxes": [
+    [
+     0.0217,
+     0.7863,
+     0.2399,
+     0.0334
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Market share of paying customers",
+   "value": "~5%",
+   "period": "",
+   "kind": "actual",
+   "page": 17,
+   "quote": "We believe we’ve captured ~5% of this market as paying customers and ~15% as registered members",
+   "source": "text",
+   "boxes": [
+    [
+     0.1267,
+     0.9342,
+     0.8515,
+     0.0278
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Market share of registered members",
+   "value": "~15%",
+   "period": "",
+   "kind": "actual",
+   "page": 17,
+   "quote": "We believe we’ve captured ~5% of this market as paying customers and ~15% as registered members",
+   "source": "text",
+   "boxes": [
+    [
+     0.1267,
+     0.9342,
+     0.8515,
+     0.0278
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Share of members agency",
+   "value": "~35%",
+   "period": "2011",
+   "kind": "actual",
+   "page": 18,
+   "quote": "(~35% of current members)",
+   "source": "text",
+   "boxes": [
+    [
+     0.392,
+     0.4198,
+     0.2326,
+     0.0278
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Share of members in-house",
+   "value": "~55%",
+   "period": "2011",
+   "kind": "actual",
+   "page": 18,
+   "quote": "(~55% of current members)",
+   "source": "text",
+   "boxes": [
+    [
+     0.0502,
+     0.4198,
+     0.2326,
+     0.0278
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Share of members independent",
+   "value": "~10%",
+   "period": "2011",
+   "kind": "actual",
+   "page": 18,
+   "quote": "(~10% of current members)",
+   "source": "text",
+   "boxes": [
+    [
+     0.7337,
+     0.4198,
+     0.2326,
+     0.0278
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Cost of paid acquisition",
+   "value": "~$100",
+   "period": "2011",
+   "kind": "actual",
+   "page": 20,
+   "quote": "Avg. Cost of Paid Acquisition ~$100",
+   "source": "text",
+   "boxes": [
+    [
+     0.2147,
+     0.8193,
+     0.3899,
+     0.0381
+    ],
+    [
+     0.6851,
+     0.8189,
+     0.0857,
+     0.0403
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Customer lifetime value",
+   "value": "~$900",
+   "period": "2011",
+   "kind": "actual",
+   "page": 20,
+   "quote": "Avg. Customer Lifetime Value ~$900",
+   "source": "text",
+   "boxes": [
+    [
+     0.203,
+     0.5946,
+     0.4012,
+     0.0381
+    ],
+    [
+     0.6851,
+     0.5915,
+     0.0857,
+     0.0403
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Estimated revenue",
+   "value": "$12 - $13 million",
+   "period": "2011",
+   "kind": "estimate",
+   "page": 20,
+   "quote": "2011 Estimated Revenue $12 - $13 million",
+   "source": "text",
+   "boxes": [
+    [
+     0.2642,
+     0.1451,
+     0.3405,
+     0.0381
+    ],
+    [
+     0.6851,
+     0.1429,
+     0.2242,
+     0.0403
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Implied customer life",
+   "value": "~9",
+   "period": "2011",
+   "kind": "actual",
+   "page": 20,
+   "quote": "~9 Months",
+   "source": "text",
+   "boxes": [
+    [
+     0.6851,
+     0.7044,
+     0.1432,
+     0.0381
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "New free trials per day",
+   "value": "~100",
+   "period": "2011",
+   "kind": "actual",
+   "page": 20,
+   "quote": "# of New Free Trials / Day ~100",
+   "source": "text",
+   "boxes": [
+    [
+     0.2515,
+     0.4822,
+     0.3532,
+     0.0381
+    ],
+    [
+     0.6851,
+     0.4831,
+     0.0687,
+     0.0381
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Churn period",
+   "value": "2",
+   "period": "2011",
+   "kind": "actual",
+   "page": 21,
+   "quote": "2 Paid Months",
+   "source": "text",
+   "boxes": [
+    [
+     0.4113,
+     0.2575,
+     0.1951,
+     0.0381
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Churn rate",
+   "value": "~25%",
+   "period": "2011",
+   "kind": "actual",
+   "page": 21,
+   "quote": "Churn Rate in 1st 2 Paid Months ~25%",
+   "source": "text",
+   "boxes": [
+    [
+     0.1727,
+     0.2551,
+     0.4337,
+     0.0405
+    ],
+    [
+     0.6851,
+     0.2618,
+     0.0789,
+     0.0381
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Email subscribers",
+   "value": "~300K",
+   "period": "2011",
+   "kind": "actual",
+   "page": 21,
+   "quote": "Email Subscribers ~300K",
+   "source": "text",
+   "boxes": [
+    [
+     0.3626,
+     0.4822,
+     0.2459,
+     0.0381
+    ],
+    [
+     0.6851,
+     0.4831,
+     0.0891,
+     0.0381
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Estimated net profit",
+   "value": "~$1 million",
+   "period": "2011",
+   "kind": "estimate",
+   "page": 21,
+   "quote": "Estimated Net Profit in 2011 ~$1 million",
+   "source": "text",
+   "boxes": [
+    [
+     0.2307,
+     0.7069,
+     0.378,
+     0.0382
+    ],
+    [
+     0.6851,
+     0.7022,
+     0.1467,
+     0.0403
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Free trial conversion rate",
+   "value": "~57%",
+   "period": "2011",
+   "kind": "actual",
+   "page": 21,
+   "quote": "% of Free Trials Converting to Paid ~57%",
+   "source": "text",
+   "boxes": [
+    [
+     0.1323,
+     0.1451,
+     0.4741,
+     0.0381
+    ],
+    [
+     0.6851,
+     0.1451,
+     0.0789,
+     0.0381
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Infrastructure costs",
+   "value": "~$180K",
+   "period": "2011",
+   "kind": "actual",
+   "page": 21,
+   "quote": "Crawling, Serving, Hosting + Processing ~$180K / Month",
+   "source": "text",
+   "boxes": [
+    [
+     0.0625,
+     0.9295,
+     0.8389,
+     0.0403
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Staffing costs",
+   "value": "~$650K",
+   "period": "2011",
+   "kind": "actual",
+   "page": 21,
+   "quote": "~$650K / Month",
+   "source": "text",
+   "boxes": [
+    [
+     0.6851,
+     0.8189,
+     0.2163,
+     0.0403
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Capital onto balance sheet",
+   "value": "$13-19 Million",
+   "period": "",
+   "kind": "target",
+   "page": 23,
+   "quote": "Onto Balance Sheet: $13-19 Million",
+   "source": "text",
+   "boxes": [
+    [
+     0.041,
+     0.5218,
+     0.384,
+     0.0522
+    ],
+    [
+     0.4767,
+     0.5189,
+     0.259,
+     0.0551
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Founder equity",
+   "value": "$6-7 Million",
+   "period": "",
+   "kind": "target",
+   "page": 23,
+   "quote": "Founder Equity: $6-7 Million",
+   "source": "text",
+   "boxes": [
+    [
+     0.128,
+     0.3586,
+     0.2938,
+     0.0521
+    ],
+    [
+     0.4767,
+     0.3556,
+     0.2129,
+     0.0551
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Fundraising amount",
+   "value": "$20-$25 Million",
+   "period": "",
+   "kind": "target",
+   "page": 23,
+   "quote": "Raising: $20-$25 Million",
+   "source": "text",
+   "boxes": [
+    [
+     0.273,
+     0.1954,
+     0.1506,
+     0.0521
+    ],
+    [
+     0.4767,
+     0.1924,
+     0.282,
+     0.0551
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Team size",
+   "value": "40-100",
+   "period": "",
+   "kind": "actual",
+   "page": 31,
+   "quote": "2 Year Team Roadmap from 40-100 Mozzers",
+   "source": "text",
+   "boxes": [
+    [
+     0.0693,
+     0.1248,
+     0.8615,
+     0.0521
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Community members",
+   "value": "300K+",
+   "period": "",
+   "kind": "actual",
+   "page": 35,
+   "quote": "300K+ marketers",
+   "source": "text",
+   "boxes": [
+    [
+     0.653,
+     0.1954,
+     0.318,
+     0.0521
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Other numbers",
+   "value": "90%+",
+   "period": "",
+   "kind": "other",
+   "page": 9,
+   "quote": "Organic drives 90%+ of traffic (but garners only ~$5 billion of investment in 2011)",
+   "source": "text",
+   "boxes": [
+    [
+     0.0392,
+     0.2594,
+     0.204,
+     0.0444
+    ],
+    [
+     0.0374,
+     0.3127,
+     0.2,
+     0.0445
+    ],
+    [
+     0.0511,
+     0.364,
+     0.1783,
+     0.0333
+    ],
+    [
+     0.0712,
+     0.404,
+     0.1381,
+     0.0333
+    ],
+    [
+     0.0364,
+     0.444,
+     0.2021,
+     0.0333
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Other numbers",
+   "value": "~$5 billion",
+   "period": "",
+   "kind": "other",
+   "page": 9,
+   "quote": "Organic drives 90%+ of traffic (but garners only ~$5 billion of investment in 2011)",
+   "source": "text",
+   "boxes": [
+    [
+     0.0392,
+     0.2594,
+     0.204,
+     0.0444
+    ],
+    [
+     0.0374,
+     0.3127,
+     0.2,
+     0.0445
+    ],
+    [
+     0.0511,
+     0.364,
+     0.1783,
+     0.0333
+    ],
+    [
+     0.0712,
+     0.404,
+     0.1381,
+     0.0333
+    ],
+    [
+     0.0364,
+     0.444,
+     0.2021,
+     0.0333
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Other numbers",
+   "value": "<10%",
+   "period": "",
+   "kind": "other",
+   "page": 9,
+   "quote": "Paid drives <10% of web traffic (but wins a whopping $31+ Billion of investment in 2011)",
+   "source": "text",
+   "boxes": [
+    [
+     0.7874,
+     0.415,
+     0.158,
+     0.0444
+    ],
+    [
+     0.774,
+     0.4683,
+     0.1847,
+     0.0444
+    ],
+    [
+     0.8215,
+     0.5216,
+     0.0822,
+     0.0444
+    ],
+    [
+     0.753,
+     0.5729,
+     0.2246,
+     0.0333
+    ],
+    [
+     0.7899,
+     0.6129,
+     0.1511,
+     0.0333
+    ],
+    [
+     0.7615,
+     0.6529,
+     0.2021,
+     0.0333
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Other numbers",
+   "value": "$31+ Billion",
+   "period": "",
+   "kind": "other",
+   "page": 9,
+   "quote": "Paid drives <10% of web traffic (but wins a whopping $31+ Billion of investment in 2011)",
+   "source": "text",
+   "boxes": [
+    [
+     0.7874,
+     0.415,
+     0.158,
+     0.0444
+    ],
+    [
+     0.774,
+     0.4683,
+     0.1847,
+     0.0444
+    ],
+    [
+     0.8215,
+     0.5216,
+     0.0822,
+     0.0444
+    ],
+    [
+     0.753,
+     0.5729,
+     0.2246,
+     0.0333
+    ],
+    [
+     0.7899,
+     0.6129,
+     0.1511,
+     0.0333
+    ],
+    [
+     0.7615,
+     0.6529,
+     0.2021,
+     0.0333
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Other numbers",
+   "value": "75%+",
+   "period": "",
+   "kind": "other",
+   "page": 13,
+   "quote": "Many (75%+): Most (~50%): Some (~10%):",
+   "source": "text",
+   "boxes": [
+    [
+     0.0729,
+     0.4278,
+     0.8705,
+     0.0444
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Other numbers",
+   "value": "~50%",
+   "period": "",
+   "kind": "other",
+   "page": 13,
+   "quote": "Many (75%+): Most (~50%): Some (~10%):",
+   "source": "text",
+   "boxes": [
+    [
+     0.0729,
+     0.4278,
+     0.8705,
+     0.0444
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Other numbers",
+   "value": "~10%",
+   "period": "",
+   "kind": "other",
+   "page": 13,
+   "quote": "Many (75%+): Most (~50%): Some (~10%):",
+   "source": "text",
+   "boxes": [
+    [
+     0.0729,
+     0.4278,
+     0.8705,
+     0.0444
+    ]
+   ],
+   "finding": ""
+  },
+  {
+   "metric": "Other numbers",
+   "value": "2X+",
+   "period": "",
+   "kind": "other",
+   "page": 35,
+   "quote": "Proven record of 2X+ growth for 4 years",
+   "source": "text",
+   "boxes": [
+    [
+     0.1767,
+     0.6001,
+     0.7391,
+     0.0521
+    ]
+   ],
+   "finding": "f3"
+  }
+ ],
+ "questions": [
+  {
+   "text": "13,500 × $93 × 12 comes to about $15.1M, but slide 20 says ~$10.8 million. What explains the difference?",
+   "about": "Subscribers times monthly revenue and 12 against revenue",
+   "pages": [
+    20
+   ]
+  },
+  {
+   "text": "Slide 3 says 83%+ and slide 21 says ~82% for gross margin. Which one is right, and for what date?",
+   "about": "Two values for gross margin",
+   "pages": [
+    3,
+    21
+   ]
+  },
+  {
+   "text": "$5,700,000 ÷ $3,100,000 comes to about 1.84x, but slide 35 says 2X+. What explains the difference?",
+   "about": "Software revenue growth, 2009 to 2010",
+   "pages": [
+    3,
+    35
+   ]
+  },
+  {
+   "text": "What is the total addressable market size and what source supports it?",
+   "about": "Size of the market",
+   "pages": []
+  },
+  {
+   "text": "Who are your main competitors and how do you differentiate from them?",
+   "about": "Competitors",
+   "pages": []
+  },
+  {
+   "text": "Slide 10 says \"Very few companies are investing in this space in a serious way, and almost none target the SMB market\". How do you know? We'd like to see competitor analysis showing lack of investment and SMB targeting.",
+   "about": "Almost no companies target the SMB market",
+   "pages": [
+    10
+   ]
+  },
+  {
+   "text": "Slide 16 says \"Moz has captured an estimated 5-10% of just these 2 circles to date\". How do you know? We'd like to see calculation methodology for market capture estimates.",
+   "about": "Captured 5 to 10 percent of target market",
+   "pages": [
+    16
+   ]
+  },
+  {
+   "text": "Slide 17 says \"We believe we’ve captured ~5% of this market as paying customers and ~15% as registered members\". How do you know? We'd like to see market sizing and customer count proof.",
+   "about": "Captured 5 percent as paying customers",
+   "pages": [
+    17
+   ]
+  },
+  {
+   "text": "Slide 35 says \"Our technology lead is very hard to catch\". How do you know? We'd like to see technical benchmarking against competitors.",
+   "about": "Technology lead is very hard to catch",
+   "pages": [
+    35
+   ]
+  },
+  {
+   "text": "Slide 1 says \"How a tiny Mom + Son consultancy became the world leader in SEO Software\". How do you know? We'd like to see market share data proving world leadership in SEO software.",
+   "about": "World leader in SEO Software",
+   "pages": [
+    1
+   ]
+  },
+  {
+   "text": "Slide 9 says \"Organic drives 90%+ of traffic (but garners only ~$5 billion of investment in 2011)\". How do you know? We'd like to see independent source for traffic percentages and 2011 investment data.",
+   "about": "Organic drives 90 percent plus of traffic",
+   "pages": [
+    9
+   ]
+  },
+  {
+   "text": "Slide 9 says \"Paid drives <10% of web traffic (but wins a whopping $31+ Billion of investment in 2011)\". How do you know? We'd like to see independent source for paid traffic and investment data.",
+   "about": "Paid drives under 10 percent of traffic",
+   "pages": [
+    9
+   ]
+  }
+ ],
+ "asked": [
+  {
+   "question": "How does the company make money?",
+   "found": true,
+   "answer": "The company makes money through software subscriptions priced at $99, $499, and $1999 per month, as well as a low price model of $25 per month and Moz Alerts at $10 per month. The current revenue run rate is approximately $10.8 million, with an average monthly revenue per subscriber of around $93.",
+   "evidence": [
+    {
+     "page": 2,
+     "quote": "Prices rise to $99 / $499 / $1999 per month.",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.713,
+       0.3576,
+       0.1777,
+       0.0222
+      ],
+      [
+       0.739,
+       0.3843,
+       0.1221,
+       0.0222
+      ]
+     ]
+    },
+    {
+     "page": 32,
+     "quote": "Low Price Model ($25/month for lighter use)",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.0457,
+       0.7473,
+       0.225,
+       0.0445
+      ],
+      [
+       0.0429,
+       0.7977,
+       0.2307,
+       0.0278
+      ]
+     ]
+    },
+    {
+     "page": 32,
+     "quote": "Moz Alerts ($10/mth competitor to G Alerts)",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.4315,
+       0.7464,
+       0.1455,
+       0.0445
+      ],
+      [
+       0.3641,
+       0.7967,
+       0.28,
+       0.0278
+      ]
+     ]
+    },
+    {
+     "page": 20,
+     "quote": "Current Revenue Run Rate (June) ~$10.8 million",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.1381,
+       0.2575,
+       0.4654,
+       0.0381
+      ],
+      [
+       0.6851,
+       0.2596,
+       0.1893,
+       0.0403
+      ]
+     ]
+    },
+    {
+     "page": 20,
+     "quote": "Avg. Monthly Revenue / Subscriber ~$93",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.1252,
+       0.9295,
+       0.6286,
+       0.0403
+      ]
+     ]
+    }
+   ],
+   "unchecked": [],
+   "search": {
+    "question": "How does the company make money?",
+    "queries": [
+     "How does the company make money?",
+     "business model, pricing, commission, fee, subscription price",
+     "how we make money"
+    ],
+    "chunks": [
+     {
+      "id": "p32-1",
+      "page": 32,
+      "text": "Sales/Marketing Investments\nOrganic\n(Grow Free Traffic)\nPaid Acquisition\n(PPC, Behavioral, Social, etc)\nBranding\n(Make Moz Known + Trusted)\nTechnology Investments\nWeb Crawl\n(Grow Breadth + Freshness)\nFresh Web\n(Compete w/ Google Alerts)\nSocial Graph\n(Map the Major Networks)\nProduct Investments\nLow Price Model\n($25/month for lighter use)\nMoz Alerts\n($10/mth competitor to G Alerts)\nClassifying the Web\n(Employing Human Raters)",
+      "meaning": 0.725,
+      "words": 5.16,
+      "score": 0.955,
+      "used": true
+     },
+     {
+      "id": "p24-1",
+      "page": 24,
+      "text": "Business Risks",
+      "meaning": 0.643,
+      "words": 3.96,
+      "score": 0.655,
+      "used": false
+     },
+     {
+      "id": "p18-2",
+      "page": 18,
+      "text": "Domainer\nThese job titles/functions have the most direct use for our current software subscription.",
+      "meaning": 0.645,
+      "words": 3.78,
+      "score": 0.634,
+      "used": false
+     },
+     {
+      "id": "p5-2",
+      "page": 5,
+      "text": "Up until 2010, SEOmoz had never spent money directly to acquire customers! (No PPC, no ads, just conferences and content production, aka \"sweat marketing\") ☶\njust conferences and content production, aka “sweat marketing”) ",
+      "meaning": 0.622,
+      "words": 3.03,
+      "score": 0.518,
+      "used": false
+     },
+     {
+      "id": "p25-1",
+      "page": 25,
+      "text": "Google Integrates Much More SEO & Social Analytics Functionality in the Short Term",
+      "meaning": 0.604,
+      "words": 3.45,
+      "score": 0.501,
+      "used": false
+     },
+     {
+      "id": "p20-1",
+      "page": 20,
+      "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+      "meaning": 0.726,
+      "words": 0.0,
+      "score": 0.5,
+      "used": true
+     },
+     {
+      "id": "p2-3",
+      "page": 2,
+      "text": "Sept. 2010\nMoz's collection of tools becomes a singular, campaign-based web app. Prices rise to $99 / $499 / $1999 per month.\nJuly 2011\nSEOmoz is moving from just \"SEO\" to social media, content marketing, analytics, local and video. To this end, we've acquired \"Moz.com.\"",
+      "meaning": 0.613,
+      "words": 2.73,
+      "score": 0.476,
+      "used": true
+     }
+    ]
+   }
+  },
+  {
+   "question": "What does it cost to win a new customer?",
+   "found": true,
+   "answer": "The deck states that the average cost of paid acquisition is roughly $100.",
+   "evidence": [
+    {
+     "page": 20,
+     "quote": "Avg. Cost of Paid Acquisition ~$100",
+     "source": "text",
+     "moved": false,
+     "boxes": [
+      [
+       0.2147,
+       0.8193,
+       0.3899,
+       0.0381
+      ],
+      [
+       0.6851,
+       0.8189,
+       0.0857,
+       0.0403
+      ]
+     ]
+    }
+   ],
+   "unchecked": [],
+   "search": {
+    "question": "What does it cost to win a new customer?",
+    "queries": [
+     "What does it cost to win a new customer?",
+     "customer acquisition cost, CAC, cost of paid acquisition",
+     "marketing channels, how we get customers"
+    ],
+    "chunks": [
+     {
+      "id": "p12-1",
+      "page": 12,
+      "text": "Organic Web Marketing is Poorly Understood\nInvest in Content, Search, Social, Local and/or Participatory Online Channels\nMeasure Traffic and ROI Effectively\nRe-Invest in ROI-Positive Channels\nEarn Outsized Traffic/Branding/Customer Acquisition Rewards vs. Paid Marketing Channels\nEven those marketers who have an understanding of the process often get lost in the details or mired in the complexity of tying creative to metrics.\nRe-Invest in ROIPositive Channels",
+      "meaning": 0.709,
+      "words": 8.41,
+      "score": 1.0,
+      "used": false
+     },
+     {
+      "id": "p20-1",
+      "page": 20,
+      "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+      "meaning": 0.706,
+      "words": 8.17,
+      "score": 0.909,
+      "used": true
+     },
+     {
+      "id": "p31-2",
+      "page": 31,
+      "text": "Customer Service\nCustomer Outreach\nMarketing\n(Bring in Customers)\nContent/Media/Research\nCommunity Management\nPR / Press / Outreach\nEvents\nPaid Acquisition\nRetention\n(Keep PRO Members PRO)\nQuant + Cohort Analysis\nEmail + On-Site Messaging\nQ&A Assistance",
+      "meaning": 0.674,
+      "words": 6.1,
+      "score": 0.729,
+      "used": false
+     },
+     {
+      "id": "p14-2",
+      "page": 14,
+      "text": "These challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.\nIdentifying HighROI Channels",
+      "meaning": 0.696,
+      "words": 3.72,
+      "score": 0.711,
+      "used": false
+     },
+     {
+      "id": "p14-1",
+      "page": 14,
+      "text": "Specific, Painful Web Marketing Tasks\nEach of these requires special tools, large amounts of manual labor or custom-built, in-house/agency solutions:\nResearching New Opportunities\nIdentifying High-ROI Channels\nPrioritizing + Managing Tasks\nFinding Errors + Problems\nOptimizing Existing Channels\nTraining New Marketers\nThese challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+      "meaning": 0.675,
+      "words": 3.75,
+      "score": 0.646,
+      "used": false
+     },
+     {
+      "id": "p21-1",
+      "page": 21,
+      "text": "% of Free Trials Converting to Paid ~57%\nChurn Rate in 1st 2 Paid Months ~25%\nMonthly Visits to Moz + OSE ~1.25 million\nEmail Subscribers ~300K\nGross Margins ~82%\nEstimated Net Profit in 2011 ~$1 million\nStaffing Costs ~$650K / Month\nCrawling, Serving, Hosting + Processing ~$180K / Month",
+      "meaning": 0.656,
+      "words": 4.8,
+      "score": 0.635,
+      "used": false
+     },
+     {
+      "id": "p5-1",
+      "page": 5,
+      "text": "INBOUND MARKETING!\n(AKA all the \"free\" traffic sources)\nBlogs + Blogging\nNews/Media/PR\nSEO\nEmail\nComment Marketing\nOnline Video\nForums\nSocial Bookmarking\nDirect/Referring Links\nType-In Traffic\nQ+A Sites\nPodcasting\nWord of Mouth\nWebinars\nLocal Portals\nSocial Networks\nResearch/White Papers\nInfographics\nUp until 2010, SEOmoz had never spent money directly to acquire customers! (No PPC, no ads, just conferences and content production, aka \"sweat marketing\") ☶",
+      "meaning": 0.688,
+      "words": 2.72,
+      "score": 0.602,
+      "used": false
+     }
+    ]
+   }
+  },
+  {
+   "question": "Does the company have any patents?",
+   "found": false,
+   "answer": "The deck does not mention whether the company has any patents.",
+   "evidence": [],
+   "unchecked": [],
+   "search": {
+    "question": "Does the company have any patents?",
+    "queries": [
+     "Does the company have any patents?"
+    ],
+    "chunks": [
+     {
+      "id": "p22-1",
+      "page": 22,
+      "text": "Planned Investment Round",
+      "meaning": 0.579,
+      "words": 0.0,
+      "score": 0.5,
+      "used": false
+     },
+     {
+      "id": "p23-1",
+      "page": 23,
+      "text": "Raising: $20-$25 Million\nFounder Equity: $6-7 Million\nOnto Balance Sheet: $13-19 Million\nNew Board: 2 Investors (Michelle +1)\nNew Board: 2 Insiders (Rand +1)\nNew Board: 1 Independent (TBD)",
+      "meaning": 0.576,
+      "words": 0.0,
+      "score": 0.455,
+      "used": false
+     },
+     {
+      "id": "p10-2",
+      "page": 10,
+      "text": "(Organicus Ninjitsu)\nThese challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+      "meaning": 0.57,
+      "words": 0.0,
+      "score": 0.417,
+      "used": false
+     },
+     {
+      "id": "p5-2",
+      "page": 5,
+      "text": "Up until 2010, SEOmoz had never spent money directly to acquire customers! (No PPC, no ads, just conferences and content production, aka \"sweat marketing\") ☶\njust conferences and content production, aka “sweat marketing”) ",
+      "meaning": 0.556,
+      "words": 0.0,
+      "score": 0.385,
+      "used": false
+     },
+     {
+      "id": "p15-1",
+      "page": 15,
+      "text": "Our Target Market",
+      "meaning": 0.553,
+      "words": 0.0,
+      "score": 0.357,
+      "used": false
+     },
+     {
+      "id": "p24-1",
+      "page": 24,
+      "text": "Business Risks",
+      "meaning": 0.548,
+      "words": 0.0,
+      "score": 0.333,
+      "used": false
+     },
+     {
+      "id": "p4-1",
+      "page": 4,
+      "text": "How'd We Do That?",
+      "meaning": 0.547,
+      "words": 0.0,
+      "score": 0.312,
+      "used": false
+     }
+    ]
+   }
+  }
+ ],
+ "searches": [
+  {
+   "question": "Revenue",
+   "queries": [
+    "company revenue, annual recurring revenue, ARR, MRR, run rate",
+    "total sales and revenue this year",
+    "financial metrics revenue growth"
+   ],
+   "chunks": [
+    {
+     "id": "p3-1",
+     "page": 3,
+     "text": "2007 Software Revenue $400,000\n2008 Software Revenue $1,100,000\n2009 Software Revenue $3,100,000\n2010 Software Revenue $5,700,000\n2011 Software Revenue $12,500,000\n2007 Consulting Revenue $375,000\n2008 Consulting Revenue $300,000\n2009 Consulting Revenue $900,000\n2010 Consulting Revenue $-\n2011 Consulting Revenue $-\n2007 Monthly Visits 250,000\n2008 Monthly Visits 400,000\n2009 Monthly Visits 550,000\n2010 Monthly Visits 700,000\n2011 Monthly Visits 1,250,000",
+     "meaning": 0.71,
+     "words": 5.28,
+     "score": 0.955,
+     "used": true
+    },
+    {
+     "id": "p20-1",
+     "page": 20,
+     "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+     "meaning": 0.708,
+     "words": 9.44,
+     "score": 0.955,
+     "used": true
+    },
+    {
+     "id": "p3-2",
+     "page": 3,
+     "text": "2011 Monthly Visits 1,250,000\nWe took one round of financing in 2007; $1.1MM from Ignition + Curious Office\nIn 2009, we dropped consulting entirely\nApril of 2011, we hit 1.2+MM visits/month and 10K+ subscribers\n2011 will be our first 8 figure year, and we maintain margins of 83%+\nMore about our history http://www.seomoz.org/blog/the-story-of-seomoz",
+     "meaning": 0.689,
+     "words": 4.24,
+     "score": 0.833,
+     "used": false
+    },
+    {
+     "id": "p29-1",
+     "page": 29,
+     "text": "Use of Funds / Growth Opportunities\n2011-2012",
+     "meaning": 0.681,
+     "words": 3.09,
+     "score": 0.742,
+     "used": false
+    },
+    {
+     "id": "p21-1",
+     "page": 21,
+     "text": "% of Free Trials Converting to Paid ~57%\nChurn Rate in 1st 2 Paid Months ~25%\nMonthly Visits to Moz + OSE ~1.25 million\nEmail Subscribers ~300K\nGross Margins ~82%\nEstimated Net Profit in 2011 ~$1 million\nStaffing Costs ~$650K / Month\nCrawling, Serving, Hosting + Processing ~$180K / Month",
+     "meaning": 0.657,
+     "words": 2.65,
+     "score": 0.67,
+     "used": false
+    },
+    {
+     "id": "p12-1",
+     "page": 12,
+     "text": "Organic Web Marketing is Poorly Understood\nInvest in Content, Search, Social, Local and/or Participatory Online Channels\nMeasure Traffic and ROI Effectively\nRe-Invest in ROI-Positive Channels\nEarn Outsized Traffic/Branding/Customer Acquisition Rewards vs. Paid Marketing Channels\nEven those marketers who have an understanding of the process often get lost in the details or mired in the complexity of tying creative to metrics.\nRe-Invest in ROIPositive Channels",
+     "meaning": 0.637,
+     "words": 2.83,
+     "score": 0.596,
+     "used": false
+    }
+   ]
+  },
+  {
+   "question": "Users",
+   "queries": [
+    "number of paying customers and subscribers",
+    "active users, members, sign-ups",
+    "traction: how many people use the product"
+   ],
+   "chunks": [
+    {
+     "id": "p20-1",
+     "page": 20,
+     "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+     "meaning": 0.762,
+     "words": 8.17,
+     "score": 1.0,
+     "used": true
+    },
+    {
+     "id": "p21-1",
+     "page": 21,
+     "text": "% of Free Trials Converting to Paid ~57%\nChurn Rate in 1st 2 Paid Months ~25%\nMonthly Visits to Moz + OSE ~1.25 million\nEmail Subscribers ~300K\nGross Margins ~82%\nEstimated Net Profit in 2011 ~$1 million\nStaffing Costs ~$650K / Month\nCrawling, Serving, Hosting + Processing ~$180K / Month",
+     "meaning": 0.713,
+     "words": 2.35,
+     "score": 0.682,
+     "used": true
+    },
+    {
+     "id": "p17-1",
+     "page": 17,
+     "text": "We Help Marketers Who Focus on Organic\nExclusive\nHeavy\nModerate\nMinimal\nNone\nNone\nMinimal\nModerate\nStrong\nExpert\nLevel of Experience\nFocus on Organic Web Practices (SEO, social, blogs, video, local, etc.)\nMoz's Current Target Market\nWe believe we've captured ~5% of this market as paying customers and ~15% as registered members",
+     "meaning": 0.618,
+     "words": 4.67,
+     "score": 0.655,
+     "used": false
+    },
+    {
+     "id": "p3-2",
+     "page": 3,
+     "text": "2011 Monthly Visits 1,250,000\nWe took one round of financing in 2007; $1.1MM from Ignition + Curious Office\nIn 2009, we dropped consulting entirely\nApril of 2011, we hit 1.2+MM visits/month and 10K+ subscribers\n2011 will be our first 8 figure year, and we maintain margins of 83%+\nMore about our history http://www.seomoz.org/blog/the-story-of-seomoz",
+     "meaning": 0.682,
+     "words": 2.23,
+     "score": 0.634,
+     "used": true
+    },
+    {
+     "id": "p10-1",
+     "page": 10,
+     "text": "It's a Data-Driven World and Efficiency is King\nDO MORE WITH LESS!\nWE NEED MORE FREE TRAFFIC, BUT IT ONLY SCALES W/ PEOPLE\nGIVEN THE RIGHT TOOLS + DATA, I CAN DO THE WORK OF 10!\nExecutives\n(Sealevelis HIPPOdronica)\nMarketing Managers\n(Stuckinnio Middlicom)\nWeb Marketers\n(Organicus Ninjitsu)",
+     "meaning": 0.649,
+     "words": 3.47,
+     "score": 0.627,
+     "used": false
+    },
+    {
+     "id": "p32-1",
+     "page": 32,
+     "text": "Sales/Marketing Investments\nOrganic\n(Grow Free Traffic)\nPaid Acquisition\n(PPC, Behavioral, Social, etc)\nBranding\n(Make Moz Known + Trusted)\nTechnology Investments\nWeb Crawl\n(Grow Breadth + Freshness)\nFresh Web\n(Compete w/ Google Alerts)\nSocial Graph\n(Map the Major Networks)\nProduct Investments\nLow Price Model\n($25/month for lighter use)\nMoz Alerts\n($10/mth competitor to G Alerts)\nClassifying the Web\n(Employing Human Raters)",
+     "meaning": 0.625,
+     "words": 3.5,
+     "score": 0.584,
+     "used": false
+    }
+   ]
+  },
+  {
+   "question": "Funding ask",
+   "queries": [
+    "raising funding round amount",
+    "we are seeking investment, the ask",
+    "use of funds, equity, new capital",
+    "how much money we want to raise"
+   ],
+   "chunks": [
+    {
+     "id": "p29-1",
+     "page": 29,
+     "text": "Use of Funds / Growth Opportunities\n2011-2012",
+     "meaning": 0.838,
+     "words": 6.8,
+     "score": 1.0,
+     "used": false
+    },
+    {
+     "id": "p23-1",
+     "page": 23,
+     "text": "Raising: $20-$25 Million\nFounder Equity: $6-7 Million\nOnto Balance Sheet: $13-19 Million\nNew Board: 2 Investors (Michelle +1)\nNew Board: 2 Insiders (Rand +1)\nNew Board: 1 Independent (TBD)",
+     "meaning": 0.778,
+     "words": 6.68,
+     "score": 0.909,
+     "used": true
+    },
+    {
+     "id": "p22-1",
+     "page": 22,
+     "text": "Planned Investment Round",
+     "meaning": 0.775,
+     "words": 3.9,
+     "score": 0.774,
+     "used": false
+    },
+    {
+     "id": "p30-1",
+     "page": 30,
+     "text": "Serve a Wider Audience w/ Expanded Product\n2011\nOrganic Search/SEO\n(Google, Bing, Yahoo!)\nSocial Networks\n(FB, LinkedIn, Twitter, Google+)\n2012\nLocal Search + Portals\n(Google + Bing Maps, Yelp, FourSquare)\nBrand + Link Monitoring\n(Blogs, Press Releases, Mainstream Media)\nQ+A / Social Content Sharing\n(Quora, StackExchange, Reddit, SU, Tumblr)\n2013+\nForums / Q+A\n(StackExchange, Quora, Y! Answers)\nVideo\n(YouTube, Vimeo, Self-Hosted)\nThe Next Big Thing\n(Diretories 2.0? Mobile Photo-Sharing?)",
+     "meaning": 0.656,
+     "words": 3.42,
+     "score": 0.646,
+     "used": false
+    },
+    {
+     "id": "p30-2",
+     "page": 30,
+     "text": "(Diretories 2.0? Mobile Photo-Sharing?)\nBecome the Default Productivity + Research\nSuite for Organic Web Marketers\nWhatever organic marketers are using to drive traffic and derive value, we'll help them measure,\nmonitor and improve it with a suite that's simple enough for anyone but powerful enough to support\nadvanced-expert level practitioners.",
+     "meaning": 0.639,
+     "words": 4.07,
+     "score": 0.623,
+     "used": false
+    },
+    {
+     "id": "p32-1",
+     "page": 32,
+     "text": "Sales/Marketing Investments\nOrganic\n(Grow Free Traffic)\nPaid Acquisition\n(PPC, Behavioral, Social, etc)\nBranding\n(Make Moz Known + Trusted)\nTechnology Investments\nWeb Crawl\n(Grow Breadth + Freshness)\nFresh Web\n(Compete w/ Google Alerts)\nSocial Graph\n(Map the Major Networks)\nProduct Investments\nLow Price Model\n($25/month for lighter use)\nMoz Alerts\n($10/mth competitor to G Alerts)\nClassifying the Web\n(Employing Human Raters)",
+     "meaning": 0.651,
+     "words": 2.92,
+     "score": 0.572,
+     "used": false
+    }
+   ]
+  },
+  {
+   "question": "Big claims",
+   "queries": [
+    "we are the leader, number one, best, first, only",
+    "market size and market share estimate",
+    "fastest growing, growth rate, doubled, tripled",
+    "customers love us, testimonials, satisfaction",
+    "our technology is unique, better than competitors",
+    "we will become a billion dollar company, forecast",
+    "low cost, never paid for marketing, profitable, high margins"
+   ],
+   "chunks": [
+    {
+     "id": "p15-1",
+     "page": 15,
+     "text": "Our Target Market",
+     "meaning": 0.693,
+     "words": 2.64,
+     "score": 1.0,
+     "used": false
+    },
+    {
+     "id": "p21-1",
+     "page": 21,
+     "text": "% of Free Trials Converting to Paid ~57%\nChurn Rate in 1st 2 Paid Months ~25%\nMonthly Visits to Moz + OSE ~1.25 million\nEmail Subscribers ~300K\nGross Margins ~82%\nEstimated Net Profit in 2011 ~$1 million\nStaffing Costs ~$650K / Month\nCrawling, Serving, Hosting + Processing ~$180K / Month",
+     "meaning": 0.634,
+     "words": 7.45,
+     "score": 1.0,
+     "used": false
+    },
+    {
+     "id": "p36-1",
+     "page": 36,
+     "text": "We have a rare opportunity to become\nSeattle's next $1 billion+ company, and we'd\nlove to have you join us for the ride.",
+     "meaning": 0.697,
+     "words": 6.1,
+     "score": 1.0,
+     "used": false
+    },
+    {
+     "id": "p31-2",
+     "page": 31,
+     "text": "Customer Service\nCustomer Outreach\nMarketing\n(Bring in Customers)\nContent/Media/Research\nCommunity Management\nPR / Press / Outreach\nEvents\nPaid Acquisition\nRetention\n(Keep PRO Members PRO)\nQuant + Cohort Analysis\nEmail + On-Site Messaging\nQ&A Assistance",
+     "meaning": 0.657,
+     "words": 2.47,
+     "score": 0.909,
+     "used": false
+    },
+    {
+     "id": "p5-2",
+     "page": 5,
+     "text": "Up until 2010, SEOmoz had never spent money directly to acquire customers! (No PPC, no ads, just conferences and content production, aka \"sweat marketing\") ☶\njust conferences and content production, aka “sweat marketing”) ",
+     "meaning": 0.629,
+     "words": 4.86,
+     "score": 0.871,
+     "used": false
+    },
+    {
+     "id": "p29-1",
+     "page": 29,
+     "text": "Use of Funds / Growth Opportunities\n2011-2012",
+     "meaning": 0.619,
+     "words": 3.09,
+     "score": 0.857,
+     "used": false
+    },
+    {
+     "id": "p35-1",
+     "page": 35,
+     "text": "#1:\nPassionate community of 300K+ marketers\n#2:\nOur technology lead is very hard to catch\n#3:\nProven record of 2X+ growth for 4 years\n#4:\nUnique, world-changing culture & attitude",
+     "meaning": 0.622,
+     "words": 6.58,
+     "score": 0.857,
+     "used": true
+    },
+    {
+     "id": "p31-1",
+     "page": 31,
+     "text": "2 Year Team Roadmap from 40-100 Mozzers\nProduct\n(Design the Right Software)\nUser Experience\nDesign + UI\nSubject Matter Experts\nWireframing + Specs\nTesting / QA\nOperations\n(Make Moz Run Smoothly)\nFinancial + Accounting\nFacilities\nHR/Mozzer Happiness\nEngineering\n(Build Amazing $#*!)\nBroad Web Crawl\nRankings Data\nLocal Data\nSocial Data\nFront End / Web App\nFresh Web Data\nCustomer Success\n(Delight Moz Members)\nAPI & Higher-Tier Sales\nCustomer Service",
+     "meaning": 0.663,
+     "words": 1.79,
+     "score": 0.857,
+     "used": false
+    },
+    {
+     "id": "p10-1",
+     "page": 10,
+     "text": "It's a Data-Driven World and Efficiency is King\nDO MORE WITH LESS!\nWE NEED MORE FREE TRAFFIC, BUT IT ONLY SCALES W/ PEOPLE\nGIVEN THE RIGHT TOOLS + DATA, I CAN DO THE WORK OF 10!\nExecutives\n(Sealevelis HIPPOdronica)\nMarketing Managers\n(Stuckinnio Middlicom)\nWeb Marketers\n(Organicus Ninjitsu)",
+     "meaning": 0.582,
+     "words": 2.97,
+     "score": 0.839,
+     "used": false
+    },
+    {
+     "id": "p1-1",
+     "page": 1,
+     "text": "The Next Stage of Moz:\nHow a tiny Mom + Son consultancy became the world leader in SEO Software, and our roadmap to being Seattle's next $1 Billion company\nRand Fishkin, CEO & Co-founder, SEOmoz\nJuly 2011",
+     "meaning": 0.594,
+     "words": 2.85,
+     "score": 0.801,
+     "used": true
+    },
+    {
+     "id": "p16-2",
+     "page": 16,
+     "text": "Moz has captured an estimated 5-10% of just these 2 circles to date\nToday, Moz focuses on just the red \"SEO\" circles. In the future, many more of these will become customer targets. (BTW - I cheated by using two bubbles for \"SEO\" - sorry about that Venn\nDiagram purists!)",
+     "meaning": 0.666,
+     "words": 1.72,
+     "score": 0.75,
+     "used": true
+    },
+    {
+     "id": "p32-1",
+     "page": 32,
+     "text": "Sales/Marketing Investments\nOrganic\n(Grow Free Traffic)\nPaid Acquisition\n(PPC, Behavioral, Social, etc)\nBranding\n(Make Moz Known + Trusted)\nTechnology Investments\nWeb Crawl\n(Grow Breadth + Freshness)\nFresh Web\n(Compete w/ Google Alerts)\nSocial Graph\n(Map the Major Networks)\nProduct Investments\nLow Price Model\n($25/month for lighter use)\nMoz Alerts\n($10/mth competitor to G Alerts)\nClassifying the Web\n(Employing Human Raters)",
+     "meaning": 0.593,
+     "words": 4.98,
+     "score": 0.732,
+     "used": false
+    },
+    {
+     "id": "p20-1",
+     "page": 20,
+     "text": "2011 Estimated Revenue $12 - $13 million\nCurrent Revenue Run Rate (June) ~$10.8 million\nNumber of PRO Subscribers ~13,500\n# of New Free Trials / Day ~100\nAvg. Customer Lifetime Value ~$900\nImplied Customer Life ~9 Months\nAvg. Cost of Paid Acquisition ~$100\nAvg. Monthly Revenue / Subscriber ~$93",
+     "meaning": 0.571,
+     "words": 2.68,
+     "score": 0.682,
+     "used": false
+    },
+    {
+     "id": "p17-1",
+     "page": 17,
+     "text": "We Help Marketers Who Focus on Organic\nExclusive\nHeavy\nModerate\nMinimal\nNone\nNone\nMinimal\nModerate\nStrong\nExpert\nLevel of Experience\nFocus on Organic Web Practices (SEO, social, blogs, video, local, etc.)\nMoz's Current Target Market\nWe believe we've captured ~5% of this market as paying customers and ~15% as registered members",
+     "meaning": 0.629,
+     "words": 2.36,
+     "score": 0.68,
+     "used": true
+    },
+    {
+     "id": "p10-2",
+     "page": 10,
+     "text": "(Organicus Ninjitsu)\nThese challenges require scalable, high quality software to solve. Very few companies are investing in this space in a serious way, and almost none target the SMB market.",
+     "meaning": 0.615,
+     "words": 2.85,
+     "score": 0.68,
+     "used": true
+    },
+    {
+     "id": "p13-2",
+     "page": 13,
+     "text": "Yelp\nWhy should a marketer log into 10+ sites/tools just to get the basic numbers they need to measure and improve their campaigns? Moz can (and should) put this all in one place.\nMany (75%+): Most (~50%): Some (~10%):",
+     "meaning": 0.472,
+     "words": 5.66,
+     "score": 0.672,
+     "used": false
+    },
+    {
+     "id": "p3-2",
+     "page": 3,
+     "text": "2011 Monthly Visits 1,250,000\nWe took one round of financing in 2007; $1.1MM from Ignition + Curious Office\nIn 2009, we dropped consulting entirely\nApril of 2011, we hit 1.2+MM visits/month and 10K+ subscribers\n2011 will be our first 8 figure year, and we maintain margins of 83%+\nMore about our history http://www.seomoz.org/blog/the-story-of-seomoz",
+     "meaning": 0.391,
+     "words": 4.73,
+     "score": 0.551,
+     "used": false
+    },
+    {
+     "id": "p9-1",
+     "page": 9,
+     "text": "Organic Marketing is Under-Invested\nOrganic drives 90%+ of traffic (but garners only ~$5 billion of investment in 2011)\nSocial Networking\nSocial News\nPaid Advertising\nBlogs + Forums\nDirect/Type-In\nOther Referring Sites\nSearch\nPaid drives <10% of web traffic (but wins a whopping $31+ Billion of investment in 2011)\nPercent of Web Traffic from Various Sources to the Average Website",
+     "meaning": 0.451,
+     "words": 3.34,
+     "score": 0.551,
+     "used": true
+    },
+    {
+     "id": "p6-1",
+     "page": 6,
+     "text": "That's what we want to help other companies measure + improve through our cloud-based software.",
+     "meaning": 0.663,
+     "words": 0.0,
+     "score": 0.455,
+     "used": false
+    }
+   ]
+  }
+ ],
+ "quotes": {
+  "kept": 34,
+  "moved": 0,
+  "rejected": []
+ },
+ "counts": {
+  "chunks": 49,
+  "numbers": 55,
+  "picture_slides": 36
+ },
+ "pages": [
+  {
+   "page": 1,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 2,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 3,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 4,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 5,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 6,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 7,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 8,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 9,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 10,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 11,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 12,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 13,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 14,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 15,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 16,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 17,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 18,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 19,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 20,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 21,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 22,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 23,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 24,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 25,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 26,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 27,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 28,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 29,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 30,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 31,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 32,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 33,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 34,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 35,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  },
+  {
+   "page": 36,
+   "ratio": 1.3333,
+   "read_from": "picture"
+  }
+ ]
+}

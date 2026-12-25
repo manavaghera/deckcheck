@@ -1,0 +1,114 @@
+@font-face {
+  font-family: Archivo;
+  src: url(../fonts/archivo.woff2) format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-display: swap;
+}
+
+:root {
+  --felt: #1a6b4b;
+  --felt-deep: #0f4a33;
+  --felt-line: #a9d3bf;
+  --ink: #0e1f18;
+  --ink-soft: #47584f;
+  --card: #fff;
+  --sheet: #eef4f0;
+  --rule: #c9d6ce;
+  --red: #f0432f;
+  --yellow: #ffd02b;
+  --blue: #3b8cf5;
+  --paper-shadow: 0 1px 1px rgb(6 32 21 / .25), 0 8px 18px -6px rgb(6 32 21 / .35);
+  --ease: cubic-bezier(.2, .75, .2, 1);
+  --gutter: clamp(1.15rem, 4vw, 4rem);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; background: var(--felt); }
+body {
+  margin: 0; color: var(--ink); background: var(--felt);
+  font: 420 1.0625rem/1.5 Archivo, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased; overflow-wrap: anywhere;
+}
+h1, h2, h3, p, dl, dd, ol, ul, blockquote, figure { margin: 0; padding: 0; }
+ol, ul { list-style: none; }
+h1, h2, h3 { font-weight: 720; font-stretch: 112%; line-height: 1; letter-spacing: -.022em; text-wrap: balance; }
+h1 { font-size: clamp(2.3rem, 6vw, 5.9rem); line-height: .95; }
+h2 { font-size: clamp(2.1rem, 4.3vw, 4rem); }
+h3 { font-size: clamp(1.35rem, 1.9vw, 1.75rem); line-height: 1.12; letter-spacing: -.012em; }
+p { max-width: 62ch; text-wrap: pretty; }
+a { color: inherit; text-underline-offset: .18em; text-decoration-thickness: .08em; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+img { display: block; max-width: 100%; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; }
+#main:focus { outline: 0; }
+
+.felt {
+  color: #fff;
+  background:
+    url(../img/felt.png) 0 0 / 128px,
+    radial-gradient(ellipse 85% 75% at 62% 38%, #26805b 0, var(--felt) 48%, var(--felt-deep) 115%);
+}
+
+.skip { position: fixed; left: 1rem; top: -4rem; z-index: 50; background: var(--card); color: var(--ink); padding: .6rem 1rem; }
+.skip:focus { top: 1rem; }
+.noscript { padding: 2rem; color: #fff; }
+
+.bar {
+  position: fixed; inset: 0 0 auto; z-index: 20; color: #fff;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 1.1rem var(--gutter); pointer-events: none;
+}
+.bar > * { pointer-events: auto; }
+.bar nav { display: flex; align-items: center; gap: clamp(1rem, 2.6vw, 1.5rem); white-space: nowrap; }
+.brand {
+  display: inline-flex; align-items: center; gap: .6rem; text-decoration: none; white-space: nowrap;
+  font-weight: 720; font-stretch: 112%; font-size: 1.15rem; letter-spacing: -.01em;
+}
+.brand svg { width: 1.9rem; height: 1.5rem; }
+/* It has no background, so only the opening scene, where nothing scrolls under it, keeps it in place. */
+body:not([data-view="home"]) .bar { position: absolute; }
+[data-view="working"] .bar nav { visibility: hidden; }
+
+.button {
+  display: inline-block; background: var(--yellow); color: var(--ink); text-decoration: none;
+  font-weight: 660; line-height: 1; white-space: nowrap; padding: 1rem 1.4rem; border-radius: 3px;
+  box-shadow: 0 3px 0 #b98f00, 0 10px 18px -8px rgb(6 32 21 / .6);
+  transition: transform .12s, box-shadow .12s, background-color .15s;
+}
+.button:hover { background: #ffdb5c; }
+.button:active { transform: translateY(3px); box-shadow: 0 0 0 #b98f00, 0 3px 6px -3px rgb(6 32 21 / .6); }
+.button--small { padding: .7rem .95rem; font-size: .95rem; }
+
+.problem {
+  background: var(--card); color: var(--ink); border-left: .5rem solid var(--red);
+  padding: .8rem 1rem; font-weight: 520; max-width: 32rem;
+}
+
+.lightbox {
+  border: 0; padding: 0; margin: auto; background: none; color: #fff; overflow: visible;
+  width: min(94vw, 76rem, 135vh);
+}
+.lightbox::backdrop { background: rgb(8 40 27 / .95); }
+.lightbox[open] { animation: lift .42s var(--ease); }
+.lightbox header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; padding: 0 0 .8rem; gap: .5rem 1rem; }
+.lightbox header h2, .lightbox nav button { white-space: nowrap; }
+.lightbox header h2 { font-size: 1.5rem; }
+.lightbox nav { display: flex; gap: .5rem; }
+.lightbox nav button { border: 1.5px solid var(--felt-line); border-radius: 3px; padding: .5rem .85rem; line-height: 1.2; }
+.lightbox nav button:hover { background: #fff; color: var(--ink); }
+.lightbox nav button:disabled { opacity: .35; cursor: default; background: none; color: inherit; }
+@keyframes lift { from { transform: perspective(1200px) translateY(9vh) rotateX(24deg) scale(.86); opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0s !important; transition-duration: .01ms !important; }
+}
+
+/* The menu drops links it has no room for. The start page and the end of a report have them too. */
+@media (max-width: 34rem) { .bar nav [data-example] { display: none; } }
+@media (max-width: 26rem) { .bar nav [data-decks] { display: none; } }
+@media (max-width: 30rem) {
+  .lightbox header h2 { font-size: 1.25rem; }
+  .lightbox nav button { padding: .55rem .6rem; font-size: 1rem; }
+}

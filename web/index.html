@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deckcheck: check a pitch deck before you believe it</title>
+<meta name="description" content="Upload a startup pitch deck. See its revenue, users and funding ask, plus the numbers and claims that don't hold up, with the slide and the exact words.">
+<meta name="theme-color" content="#1a6b4b">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/table.css">
+<link rel="stylesheet" href="css/report.css">
+<link rel="stylesheet" href="css/extras.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body data-view="home">
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="brand" href="#/"><svg viewBox="0 0 30 24" aria-hidden="true"><use href="img/icon.svg#mark"/></svg>Deckcheck</a>
+  <nav>
+    <a href="#/decks" data-decks hidden>Your decks</a>
+    <a href="#/example" data-example hidden>Example</a>
+    <button class="button button--small" type="button" data-choose>Check a PDF</button>
+  </nav>
+</header>
+
+<input type="file" id="file" accept="application/pdf,.pdf" hidden>
+
+<main id="main" tabindex="-1">
+
+  <section id="home" class="view felt" aria-label="Start">
+    <div class="track">
+      <div class="stage" data-scene="0">
+        <div class="scene" id="hero-cards" aria-hidden="true"></div>
+
+        <div class="caption" data-scene="0">
+          <h1><span>Check the deck</span> <span>before you</span> <span>believe it.</span></h1>
+          <p>Upload a startup's pitch deck. You get its revenue, users and funding ask, plus every number and claim that doesn't hold up.</p>
+          <div class="drop" data-drop>
+            <button class="button" type="button" data-choose>Choose a PDF</button>
+            <span>or drop it anywhere on the table</span>
+          </div>
+          <p class="problem" role="alert" data-problem hidden></p>
+          <p class="aside" data-example hidden><a href="#/example">See a finished check of a real deck</a></p>
+          <p class="aside" data-decks hidden><a href="#/decks">Open a deck you checked before</a></p>
+        </div>
+
+        <div class="caption" data-scene="1">
+          <h2>It reads every slide, pictures too.</h2>
+          <p>The deck is cut into small pieces. For each question, a search picks the pieces that matter, and the AI answers from those alone.</p>
+        </div>
+
+        <div class="caption" data-scene="2">
+          <h2>It catches numbers that change.</h2>
+          <p>SEOmoz's 2011 deck gives its margin twice. Slide 3 says 83% or more. Slide 21 says about 82%.</p>
+        </div>
+
+        <div class="caption" data-scene="3">
+          <h2>It does the maths.</h2>
+          <dl class="sum">
+            <div><dt>13,500 subscribers × $93 a month × 12</dt><dd style="--w:125">$15.1M</dd></div>
+            <div><dt>Yearly revenue on the same slide</dt><dd style="--w:89">$10.8M</dd></div>
+          </dl>
+        </div>
+
+        <div class="caption" data-scene="4">
+          <h2>Every flag shows the exact words.</h2>
+          <p>Each quote is checked against the slide before you see it. If the words aren't there, the quote is thrown out.</p>
+          <div class="drop" data-drop>
+            <button class="button" type="button" data-choose>Choose a PDF</button>
+            <span>or drop it anywhere on the table</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="working" class="view felt" aria-label="Checking your deck" hidden>
+    <div class="stage stage--working">
+      <div class="scene" id="working-cards" aria-hidden="true"></div>
+      <div class="progress">
+        <h1 data-working-title>Checking your deck</h1>
+        <ol class="steps" data-steps></ol>
+        <p class="wait" role="status" data-wait></p>
+        <p class="problem" role="alert" data-problem hidden></p>
+        <p class="again" data-again hidden><button class="button" type="button" data-retry>Try again</button> <a href="#/">Back to the start</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="report" class="view" aria-label="Report" hidden></section>
+
+  <section id="decks" class="view" aria-label="Your decks" hidden></section>
+</main>
+
+<div class="drophint" aria-hidden="true"><span>Drop the deck on the table</span></div>
+
+<dialog id="slide" class="lightbox" aria-label="Slide"></dialog>
+
+<noscript><p class="noscript">Deckcheck needs JavaScript to run.</p></noscript>
+</body>
+</html>
